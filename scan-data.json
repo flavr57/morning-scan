@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T15:34:59.431971+00:00",
+  "generated": "2026-12-04T21:20:33.172359+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -16,125 +16,127 @@
     },
     {
       "platform": "Project Casting",
-      "title": "Downtown Dolls Model Interview Casting Call in San Diego, California",
-      "link": "https://projectcasting.com/job/downtown-dolls-model-interview-casting-call-in-san-diego-california",
+      "title": "Apple TV Series Season 2 Casting Call for Caucasian Twins",
+      "link": "https://projectcasting.com/job/apple-tv-series-season-2-casting-call-for-caucasian-twins",
       "alert": true,
       "pay": "$",
-      "location": "California",
-      "date": "December 2, 2026",
-      "source": "Downtown Dolls",
-      "production_type": "Modeling"
+      "location": "Los Angeles, CA",
+      "date": "December 4, 2026",
+      "source": "Rich King Casting",
+      "short_description": "The second season of a hit Apple TV series is seeking Caucasian twins aged 1\u20132.5 years for an upcoming television production in Los Angeles, California.",
+      "production_type": "TV & Video"
     },
     {
       "platform": "Project Casting",
-      "title": "Verticial Social Series Los Angeles Open Casting Call",
-      "link": "https://projectcasting.com/job/verticial-social-series-los-angeles-open-casting-call",
+      "title": "TEIN Clothing Casting Call for Models",
+      "link": "https://projectcasting.com/job/tein-clothing-casting-call-for-models",
       "alert": true,
       "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 2, 2026",
-      "production_type": "Vertical Series"
+      "date": "December 4, 2026",
+      "source": "THE END IS NEAR CLOTHING",
+      "production_type": "Fashion Show"
     },
     {
       "platform": "Project Casting",
-      "title": "Digital Series Los Angeles Casting Call",
-      "link": "https://projectcasting.com/job/digital-series-los-angeles-casting-call",
+      "title": "TV Writer: Action-Adventure Comedy Limited Series (Remote, Non-Union, Paid)",
+      "link": "https://projectcasting.com/job/tv-writer-action-adventure-comedy-limited-series-remote-non-union-paid",
       "alert": true,
-      "pay": "$",
+      "pay": "$$",
       "location": "Los Angeles, CA",
-      "date": "December 2, 2026",
-      "source": "Camille Mejia",
-      "production_type": "Vertical Series"
+      "date": "December 3, 2026",
+      "source": "Resonant Blue Media",
+      "production_type": "TV & Video"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - Creative Integration - Expedia Group",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-creative-integration-at-expedia-group-4489083391",
+      "title": "Director, Head of Creative - Twitch",
+      "link": "https://www.linkedin.com/jobs/view/director-head-of-creative-at-twitch-4464164232",
       "alert": false,
-      "location": "Beverly Hills, CA",
-      "date": "6 hours ago",
-      "source": "Expedia Group"
+      "location": "Los Angeles, CA",
+      "date": "5 hours ago",
+      "source": "Twitch"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - Starz",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-at-starz-4450739044",
+      "title": "Creative Director, Devices Brand Studio - Amazon",
+      "link": "https://www.linkedin.com/jobs/view/creative-director-devices-brand-studio-at-amazon-4455904697",
       "alert": false,
       "location": "Santa Monica, CA",
-      "date": "21 hours ago",
-      "source": "Starz"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Marketing Creative Direction - Unpublished R&D Product - Riot Games",
-      "link": "https://www.linkedin.com/jobs/view/director-marketing-creative-direction-unpublished-r-d-product-at-riot-games-4495422840",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "17 hours ago",
-      "source": "Riot Games"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Marketing Creative Director III - Riot Games",
-      "link": "https://www.linkedin.com/jobs/view/marketing-creative-director-iii-at-riot-games-4495434209",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "17 hours ago",
-      "source": "Riot Games"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Creative Director, Prime, NASC - Amazon",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-prime-nasc-at-amazon-4489947451",
-      "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "23 hours ago",
+      "date": "9 hours ago",
       "source": "Amazon"
     },
     {
       "platform": "LinkedIn",
-      "title": "Director, Strategy & Ideation - ZATV",
-      "link": "https://www.linkedin.com/jobs/view/director-strategy-ideation-at-zatv-4497196306",
+      "title": "Styling Director - Contemporary Womenswear Brand - Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/styling-director-contemporary-womenswear-brand-los-angeles-at-mode-executive-4497514816",
       "alert": false,
-      "location": "Burbank, CA",
-      "date": "1 hour ago",
-      "source": "ZATV"
+      "location": "Los Angeles Metropolitan Area",
+      "date": "8 hours ago",
+      "source": "Mode Executive"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of Communications & Brand - Relativity Space",
-      "link": "https://www.linkedin.com/jobs/view/head-of-communications-brand-at-relativity-space-4490030987",
-      "alert": false,
-      "location": "Long Beach, CA",
-      "date": "1 hour ago",
-      "source": "Relativity Space"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director of Design - B\u00c9IS",
-      "link": "https://www.linkedin.com/jobs/view/director-of-design-at-b%C3%A9is-4497855748",
-      "alert": false,
-      "location": "Culver City, CA",
-      "date": "16 hours ago",
-      "source": "B\u00c9IS"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Social & Video - FOX Sports",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-social-video-at-fox-sports-4498104533",
+      "title": "Senior Vice President, Brand and Creative Services - United Talent Agency",
+      "link": "https://www.linkedin.com/jobs/view/senior-vice-president-brand-and-creative-services-at-united-talent-agency-4480001697",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "10 hours ago",
-      "source": "FOX Sports"
+      "date": "7 hours ago",
+      "source": "United Talent Agency"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of Growth and Marketing - Prox Shopping",
-      "link": "https://www.linkedin.com/jobs/view/head-of-growth-and-marketing-at-prox-shopping-4497142337",
+      "title": "Social Media Director \u2013 Fashion & Lifestyle Brand \u2013 Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/social-media-director-%E2%80%93-fashion-lifestyle-brand-%E2%80%93-los-angeles-at-mode-executive-4497530196",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "8 hours ago",
+      "source": "Mode Executive"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "CA: Director of Marketing & Communications - Green Dot Public Schools California",
+      "link": "https://www.linkedin.com/jobs/view/ca-director-of-marketing-communications-at-green-dot-public-schools-california-4482162890",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "8 hours ago",
+      "source": "Green Dot Public Schools California"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Director, Product Design - Whatnot",
+      "link": "https://www.linkedin.com/jobs/view/director-product-design-at-whatnot-4471982423",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "5 hours ago",
+      "source": "Whatnot"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Director, Global Social Media - Quince",
+      "link": "https://www.linkedin.com/jobs/view/director-global-social-media-at-quince-4481622991",
       "alert": false,
       "location": "Los Angeles, CA",
       "date": "4 hours ago",
-      "source": "Prox Shopping"
+      "source": "Quince"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Lead Social Producer - Hot Smart Rich - Hot Smart Rich",
+      "link": "https://www.linkedin.com/jobs/view/lead-social-producer-hot-smart-rich-at-hot-smart-rich-4496120166",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "7 hours ago",
+      "source": "Hot Smart Rich"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Lead Social Producer - Hot Smart Rich - FLIGHTSTORY",
+      "link": "https://www.linkedin.com/jobs/view/lead-social-producer-hot-smart-rich-at-flightstory-4496119174",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "7 hours ago",
+      "source": "FLIGHTSTORY"
     },
     {
       "platform": "Central Casting",
@@ -156,6 +158,26 @@
       "link": "https://blog.centralcasting.com/jobs-la/2025/union-and-non-union-template-please-dont-delete-yab5m-3tdfg",
       "alert": false,
       "date": "November 04, 2026"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Mansion Party - Fancy Guest w/New Luxury Car",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true,
+      "location": "Los Angeles, CA"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Mansion Party - Fancy Guest",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true,
+      "location": "Los Angeles, CA"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Various Restaurant Roles",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
     },
     {
       "platform": "Everyset",
@@ -197,105 +219,14 @@
     },
     {
       "platform": "Everyset",
-      "title": "18TLY Halloween BG w/ Costumes",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true,
-      "location": "Los Angeles, CA"
-    },
-    {
-      "platform": "Everyset",
       "title": "WGI Employee (FINANCE/LAWYER TYPES)",
       "link": "https://jobs.everyset.com/job-board",
       "alert": true
     },
     {
-      "platform": "Everyset",
-      "title": "Tiki Bar Customers",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
-      "platform": "Everyset",
-      "title": "Stand In #7",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
       "platform": "UserInterviews",
-      "title": "We want your feedback!",
-      "link": "https://www.userinterviews.com/projects/l490cB4TOA/apply",
-      "pay": "$70",
-      "duration": "30 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "College Students: Join an In-Person Research Session on How You Learn",
-      "link": "https://www.userinterviews.com/projects/HAuamkQPqA/apply",
-      "pay": "$150",
-      "duration": "90 MIN",
-      "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "High School Students students: Share Your School Experience",
-      "link": "https://www.userinterviews.com/projects/sEoh605g2w/apply",
-      "pay": "$200",
-      "duration": "120 MIN",
-      "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "High School Students and College students: Share Your School Experience",
-      "link": "https://www.userinterviews.com/projects/rwiwmi7vHg/apply",
-      "pay": "$200",
-      "duration": "90 MIN",
-      "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Task based",
-      "link": "https://www.userinterviews.com/projects/BtWqlzQwNQ/apply",
-      "pay": "$25",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Task based",
-      "link": "https://www.userinterviews.com/projects/3-mh29TqRw/apply",
-      "pay": "$20",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for children 5-8 years old to test a new children's app!",
-      "link": "https://www.userinterviews.com/projects/fHV-t6ChTQ/apply",
-      "pay": "$100",
-      "duration": "45 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Compare three websites",
-      "link": "https://www.userinterviews.com/projects/PBWWxCWE4A/apply",
-      "pay": "$20",
-      "duration": "30 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Parents, tell us about the food brands you like!",
-      "link": "https://www.userinterviews.com/projects/mRvm4w43aw/apply",
+      "title": "Scheduling agent training",
+      "link": "https://www.userinterviews.com/projects/kLWchXeUlQ/apply",
       "pay": "$75",
       "duration": "60 MIN",
       "source": "UserInterviews",
@@ -303,12 +234,84 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Paid Interview | Shape How Fleets Respond to Driver Incidents",
-      "link": "https://www.userinterviews.com/projects/fHVWAeloBw/apply",
-      "pay": "$325",
-      "duration": "60 MIN",
+      "title": "Have opinions on current events? We want to hear from you!",
+      "link": "https://www.userinterviews.com/projects/p2Di60u50A/apply",
+      "pay": "$120",
+      "duration": "120 MIN",
       "source": "UserInterviews",
       "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Feedback on Workplace Software",
+      "link": "https://www.userinterviews.com/projects/62U6tEueTw/apply",
+      "pay": "$15",
+      "duration": "5 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Zakupy online: powiedz nam, jak to robisz",
+      "link": "https://www.userinterviews.com/projects/N3X-knLBfw/apply",
+      "pay": "$30",
+      "duration": "20 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who bet on sports!",
+      "link": "https://www.userinterviews.com/projects/MSz_hlDJ0g/apply",
+      "pay": "$10",
+      "duration": "9 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who want to share feedback on a product!",
+      "link": "https://www.userinterviews.com/projects/A54BmB091A/apply",
+      "pay": "$10",
+      "duration": "10 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who use a financial advisor!",
+      "link": "https://www.userinterviews.com/projects/4KiLmX01Dw/apply",
+      "pay": "$10",
+      "duration": "16 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who want to share feedback on a product!",
+      "link": "https://www.userinterviews.com/projects/A6Gvh1s3rA/apply",
+      "pay": "$1",
+      "duration": "1 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who want to share feedback on a product!",
+      "link": "https://www.userinterviews.com/projects/tBS7fxRh8Q/apply",
+      "pay": "$1",
+      "duration": "1 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "\u00c9tude sur une application mobile en France : votre avis nous int\u00e9resse !",
+      "link": "https://www.userinterviews.com/projects/LVLZuB5ebw/apply",
+      "pay": "$15",
+      "duration": "15 MIN",
+      "source": "UserInterviews",
+      "alert": false
     }
   ],
   "errors": {},
