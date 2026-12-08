@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-08T02:45:46.337896+00:00",
+  "generated": "2026-12-08T23:53:56.395392+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
+    {
+      "platform": "Project Casting",
+      "title": "$150/Day Casting Call for Alternative and Unique Talent",
+      "link": "https://projectcasting.com/job/150-day-casting-call-for-alternative-and-unique-talent",
+      "alert": true,
+      "pay": "$150",
+      "location": "Los Angeles, CA",
+      "date": "December 7, 2026",
+      "source": "Nimzo Casting",
+      "short_description": "An upcoming production in Los Angeles, California, is seeking individuals with distinctive looks, alternative fashion styles, and expressive personalities.",
+      "production_type": "TV & Video"
+    },
     {
       "platform": "Project Casting",
       "title": "$800/Day Los Angeles Casting Call for Twins",
@@ -49,117 +61,94 @@
       "production_type": "Fashion Show"
     },
     {
-      "platform": "Project Casting",
-      "title": "TV Writer: Action-Adventure Comedy Limited Series (Remote, Non-Union, Paid)",
-      "link": "https://projectcasting.com/job/tv-writer-action-adventure-comedy-limited-series-remote-non-union-paid",
-      "alert": true,
-      "pay": "$$",
-      "location": "Los Angeles, CA",
-      "date": "December 3, 2026",
-      "source": "Resonant Blue Media",
-      "production_type": "TV & Video"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "$400 Music Video Casting Call for Lead Male Dancers",
-      "link": "https://projectcasting.com/job/400-music-video-casting-call-for-lead-male-dancers",
-      "alert": true,
-      "pay": "$400",
-      "location": "Los Angeles, CA",
-      "date": "December 3, 2026",
-      "source": "Apecastings",
-      "short_description": "An upcoming music video production is seeking a talented male dancer for a lead role in Los Angeles, California. The production is looking for a slim, physically fit performer with the ability to e...",
-      "production_type": "Music Video"
+      "platform": "LinkedIn",
+      "title": "Creative Director, Brand - Z SUPPLY",
+      "link": "https://www.linkedin.com/jobs/view/creative-director-brand-at-z-supply-4492083248",
+      "alert": false,
+      "location": "Costa Mesa, CA",
+      "date": "5 hours ago",
+      "source": "Z SUPPLY"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director, Growth - Jerry",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-growth-at-jerry-4496806852",
+      "title": "Director, Creative Development & Strategy - Fanatics",
+      "link": "https://www.linkedin.com/jobs/view/director-creative-development-strategy-at-fanatics-4500044506",
       "alert": false,
       "location": "Los Angeles, CA",
       "date": "4 hours ago",
-      "source": "Jerry"
+      "source": "Fanatics"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - Sparks",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-at-sparks-4499264993",
+      "title": "Creative Director - Artwork, Localization Enablement & Accessibility Programs (LEAP) - Prime Video & Amazon MGM Studios",
+      "link": "https://www.linkedin.com/jobs/view/creative-director-artwork-localization-enablement-accessibility-programs-leap-at-prime-video-amazon-mgm-studios-4456716101",
       "alert": false,
-      "location": "Los Angeles, CA",
+      "location": "Culver City, CA",
       "date": "10 hours ago",
-      "source": "Sparks"
+      "source": "Prime Video & Amazon MGM Studios"
     },
     {
       "platform": "LinkedIn",
-      "title": "Executive Creative Director - Sparks",
-      "link": "https://www.linkedin.com/jobs/view/executive-creative-director-at-sparks-4499266678",
+      "title": "Brand & Creative Lead - Varda Space Industries",
+      "link": "https://www.linkedin.com/jobs/view/brand-creative-lead-at-varda-space-industries-4491125894",
       "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "10 hours ago",
-      "source": "Sparks"
+      "location": "El Segundo, CA",
+      "date": "9 hours ago",
+      "source": "Varda Space Industries"
     },
     {
       "platform": "LinkedIn",
-      "title": "Sr. Director, Creative Strategy - Disruptor - Sony Music Entertainment",
-      "link": "https://www.linkedin.com/jobs/view/sr-director-creative-strategy-disruptor-at-sony-music-entertainment-4498655440",
+      "title": "OluKai Vice President, Creative - OluKai",
+      "link": "https://www.linkedin.com/jobs/view/olukai-vice-president-creative-at-olukai-4491100242",
       "alert": false,
-      "location": "Los Angeles, CA",
+      "location": "Irvine, CA",
+      "date": "11 hours ago",
+      "source": "OluKai"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Executive Director, Marketing and Creative Services - South Orange County Community College District",
+      "link": "https://www.linkedin.com/jobs/view/executive-director-marketing-and-creative-services-at-south-orange-county-community-college-district-4500055263",
+      "alert": false,
+      "location": "Irvine, CA",
       "date": "3 hours ago",
-      "source": "Sony Music Entertainment"
+      "source": "South Orange County Community College District"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of Brand - Creator Marketing Platform - Three Pillars Recruiting",
-      "link": "https://www.linkedin.com/jobs/view/head-of-brand-creator-marketing-platform-at-three-pillars-recruiting-4437015449",
+      "title": "Sr Manager of Brand - VITAHUSTLE",
+      "link": "https://www.linkedin.com/jobs/view/sr-manager-of-brand-at-vitahustle-4499023682",
       "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "10 hours ago",
-      "source": "Three Pillars Recruiting"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Design Director, Color & Materials (Inline & Statement) - adidas",
-      "link": "https://www.linkedin.com/jobs/view/design-director-color-materials-inline-statement-at-adidas-4496457439",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "15 hours ago",
-      "source": "adidas"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Account Director, Digital & Creative - Live Nation Entertainment",
-      "link": "https://www.linkedin.com/jobs/view/account-director-digital-creative-at-live-nation-entertainment-4499429938",
-      "alert": false,
-      "location": "Los Angeles, CA",
+      "location": "El Segundo, CA",
       "date": "4 hours ago",
-      "source": "Live Nation Entertainment"
+      "source": "VITAHUSTLE"
     },
     {
       "platform": "LinkedIn",
-      "title": "Senior Studio Leader/Director - Perry Becker Design",
-      "link": "https://www.linkedin.com/jobs/view/senior-studio-leader-director-at-perry-becker-design-4498671066",
-      "alert": false,
-      "location": "Pasadena, CA",
-      "date": "2 hours ago",
-      "source": "Perry Becker Design"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Manager, Marcomm - Yamaha Corporation",
-      "link": "https://www.linkedin.com/jobs/view/manager-marcomm-at-yamaha-corporation-4463130775",
-      "alert": false,
-      "location": "Buena Park, CA",
-      "date": "2 hours ago",
-      "source": "Yamaha Corporation"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Brand Marketing - Delta Galil Industries",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-brand-marketing-at-delta-galil-industries-4447083515",
+      "title": "Senior Designer, Brand Studio - Google",
+      "link": "https://www.linkedin.com/jobs/view/senior-designer-brand-studio-at-google-4497490754",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "17 hours ago",
-      "source": "Delta Galil Industries"
+      "date": "22 minutes ago",
+      "source": "Google"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Head of Marketing - Stealth Company",
+      "link": "https://www.linkedin.com/jobs/view/head-of-marketing-at-stealth-company-4500084281",
+      "alert": false,
+      "location": "Culver City, CA",
+      "date": "1 hour ago",
+      "source": "Stealth Company"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Senior Brand Director - Aventon",
+      "link": "https://www.linkedin.com/jobs/view/senior-brand-director-at-aventon-4497483134",
+      "alert": false,
+      "location": "Brea, CA",
+      "date": "4 hours ago",
+      "source": "Aventon"
     },
     {
       "platform": "Central Casting",
@@ -181,6 +170,12 @@
       "link": "https://blog.centralcasting.com/jobs-la/2025/union-and-non-union-template-please-dont-delete-yab5m-3tdfg",
       "alert": false,
       "date": "November 04, 2026"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Detectives",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
     },
     {
       "platform": "Everyset",
@@ -236,103 +231,97 @@
     },
     {
       "platform": "Everyset",
-      "title": "College Students",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
-      "platform": "Everyset",
       "title": "WGI Employee (FINANCE/LAWYER TYPES)",
       "link": "https://jobs.everyset.com/job-board",
       "alert": true
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who pick internet plans!",
-      "link": "https://www.userinterviews.com/projects/hWM5gFT0Yw/apply",
-      "pay": "$1",
+      "title": "Looking for people who pay UK bills and insurance!",
+      "link": "https://www.userinterviews.com/projects/04uqH5nWPQ/apply",
+      "pay": "$5",
+      "duration": "15 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Creative Designer Study!",
+      "link": "https://www.userinterviews.com/projects/x4dgRuCWZA/apply",
+      "pay": "$50",
+      "duration": "45 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Everyday Food and Drink Experiences",
+      "link": "https://www.userinterviews.com/projects/CV1fOY-YIw/apply",
+      "pay": "$15",
       "duration": "5 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who teach math, English, or science!",
-      "link": "https://www.userinterviews.com/projects/hK89yCcK4g/apply",
+      "title": "UserTesting test: Survey",
+      "link": "https://www.userinterviews.com/projects/G7MSGuZNuA/apply",
       "pay": "$10",
-      "duration": "24 MIN",
+      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who teach K-12 classes!",
-      "link": "https://www.userinterviews.com/projects/kHeqkMwdGw/apply",
-      "pay": "$10",
-      "duration": "25 MIN",
+      "title": "Looking for PARENTS of Young Kids to discuss shopping habits!",
+      "link": "https://www.userinterviews.com/projects/diHFH3E_vg/apply",
+      "pay": "$125",
+      "duration": "90 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Calling all glasses and sunglasses wearers in Australia!",
+      "link": "https://www.userinterviews.com/projects/T8qvuguI_A/apply",
+      "pay": "$80",
+      "duration": "60 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who teach K-12 classes!",
-      "link": "https://www.userinterviews.com/projects/BEv2Q2IS4A/apply",
-      "pay": "$10",
-      "duration": "25 MIN",
+      "title": "Texas diabetes care pros: tell us what really works, and try something new",
+      "link": "https://www.userinterviews.com/projects/CZ50uNm_iQ/apply",
+      "pay": "$50",
+      "duration": "60 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who teach K-12 classes!",
-      "link": "https://www.userinterviews.com/projects/wf7qH2s5_g/apply",
-      "pay": "$10",
-      "duration": "16 MIN",
+      "title": "We're looking for APPLICATION SECURITY and SECURITY LEADERS at mid-size and enterprise organizations that build software in-house.",
+      "link": "https://www.userinterviews.com/projects/_n1r1kRp8Q/apply",
+      "pay": "$150",
+      "duration": "45 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "UserTesting test: Task based",
+      "link": "https://www.userinterviews.com/projects/3FfPEMFe3g/apply",
+      "pay": "$20",
+      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who buy luxury fashion gifts!",
-      "link": "https://www.userinterviews.com/projects/I7qF8h8C7Q/apply",
-      "pay": "$5",
-      "duration": "11 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who buy luxury fashion gifts!",
-      "link": "https://www.userinterviews.com/projects/gmJM8qPqiQ/apply",
-      "pay": "$5",
-      "duration": "11 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who buy luxury fashion gifts!",
-      "link": "https://www.userinterviews.com/projects/QSVLJhI3ew/apply",
-      "pay": "$5",
-      "duration": "17 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who buy luxury fashion gifts!",
-      "link": "https://www.userinterviews.com/projects/nwgnOJEPOw/apply",
-      "pay": "$5",
-      "duration": "17 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Seeking Senior Cybersecurity Decision-Makers in Financial Services for Paid Research Study",
-      "link": "https://www.userinterviews.com/projects/wGtmUD6a8A/apply",
-      "pay": "$17",
-      "duration": "15 MIN",
+      "title": "Fishing & Outdoor Gear \u2013 Share Your Thoughts!",
+      "link": "https://www.userinterviews.com/projects/xGJLdKVdbg/apply",
+      "pay": "$28",
+      "duration": "10 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -345,7 +334,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     "LinkedIn": {
       "status": "ok",
