@@ -1,7 +1,64 @@
 {
-  "generated": "2026-12-08T23:53:56.395392+00:00",
+  "generated": "2026-12-10T03:54:08.708791+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
+    {
+      "platform": "Project Casting",
+      "title": "$3,650 FIVERR National Campaign Casting Call for Karens",
+      "link": "https://projectcasting.com/job/3650-fiverr-national-campaign-casting-call-for-karens",
+      "alert": true,
+      "pay": "$3,650",
+      "location": "Los Angeles, CA",
+      "date": "December 8, 2026",
+      "source": "Fiverr",
+      "production_type": "Commercials"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "\u201cLumens\u201d Horror Short Film Casting Call for Lead and Supporting Actors",
+      "link": "https://projectcasting.com/job/lumens-horror-short-film-casting-call-for-lead-and-supporting-actors",
+      "alert": true,
+      "pay": "$$",
+      "location": "Los Angeles, CA",
+      "date": "December 9, 2026",
+      "source": "Madhouse Productions",
+      "short_description": "An upcoming creature horror short film, \u201cLumens,\u201d is seeking male actors based in Los Angeles, California, for lead and supporting roles.",
+      "production_type": "Short Film"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "KL\u00c9RIFAI | PAID FEATURE MODEL CASTING",
+      "link": "https://projectcasting.com/job/klerifai-paid-feature-model-casting",
+      "alert": true,
+      "pay": "$$$",
+      "location": "Los Angeles, CA",
+      "date": "December 9, 2026",
+      "source": "Klerifai",
+      "production_type": "Modeling"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Athletic Footwear / Apparel Shoot Casting Call for Models",
+      "link": "https://projectcasting.com/job/athletic-footwear-apparel-shoot-casting-call-for-models",
+      "alert": true,
+      "pay": "$",
+      "location": "California",
+      "date": "December 9, 2026",
+      "source": "Downtown Dolls",
+      "production_type": "Modeling"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "$100/Hour Corporate Photo Shoot Casting Call for Models",
+      "link": "https://projectcasting.com/job/100-hour-corporate-photo-shoot-casting-call-for-models",
+      "alert": true,
+      "pay": "$100",
+      "location": "California",
+      "date": "December 8, 2026",
+      "source": "Lisa Powell",
+      "short_description": "An upcoming corporate photo shoot in Pasadena, California, is seeking two male or female models ages 40\u201355 to participate in a professional photography session in an office setting.",
+      "production_type": "Modeling"
+    },
     {
       "platform": "Project Casting",
       "title": "$150/Day Casting Call for Alternative and Unique Talent",
@@ -15,140 +72,94 @@
       "production_type": "TV & Video"
     },
     {
-      "platform": "Project Casting",
-      "title": "$800/Day Los Angeles Casting Call for Twins",
-      "link": "https://projectcasting.com/job/800-day-los-angeles-casting-call-for-twins",
-      "alert": true,
-      "pay": "$800",
-      "location": "Los Angeles, CA",
-      "date": "December 7, 2026",
-      "source": "Miami Talent Casting",
-      "production_type": "TV & Video"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "\u201cLittle Bird of Verde Creek\u201d Western Drama Table Read Open Casting...",
-      "link": "https://projectcasting.com/job/little-bird-of-verde-creek-western-drama-table-read-open-casting-call",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
-      "date": "December 4, 2026",
-      "source": "Brandon Lee Keropian",
-      "short_description": "An upcoming period Western drama titled \u201cLittle Bird of Verde Creek\u201d is seeking male and female actors for principal, supporting, and featured speaking roles in a table read at the Santa Clarita In...",
-      "production_type": "TV & Video"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Apple TV Series Season 2 Casting Call for Caucasian Twins",
-      "link": "https://projectcasting.com/job/apple-tv-series-season-2-casting-call-for-caucasian-twins",
-      "alert": true,
-      "pay": "$",
-      "location": "Los Angeles, CA",
-      "date": "December 4, 2026",
-      "source": "Rich King Casting",
-      "short_description": "The second season of a hit Apple TV series is seeking Caucasian twins aged 1\u20132.5 years for an upcoming television production in Los Angeles, California.",
-      "production_type": "TV & Video"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "TEIN Clothing Casting Call for Models",
-      "link": "https://projectcasting.com/job/tein-clothing-casting-call-for-models",
-      "alert": true,
-      "pay": "$",
-      "location": "Los Angeles, CA",
-      "date": "December 4, 2026",
-      "source": "THE END IS NEAR CLOTHING",
-      "production_type": "Fashion Show"
-    },
-    {
       "platform": "LinkedIn",
-      "title": "Creative Director, Brand - Z SUPPLY",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-brand-at-z-supply-4492083248",
-      "alert": false,
-      "location": "Costa Mesa, CA",
-      "date": "5 hours ago",
-      "source": "Z SUPPLY"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Creative Development & Strategy - Fanatics",
-      "link": "https://www.linkedin.com/jobs/view/director-creative-development-strategy-at-fanatics-4500044506",
+      "title": "Visual Designer - Cella",
+      "link": "https://www.linkedin.com/jobs/view/visual-designer-at-cella-4482317482",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "4 hours ago",
-      "source": "Fanatics"
+      "date": "15 hours ago",
+      "source": "Cella"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - Artwork, Localization Enablement & Accessibility Programs (LEAP) - Prime Video & Amazon MGM Studios",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-artwork-localization-enablement-accessibility-programs-leap-at-prime-video-amazon-mgm-studios-4456716101",
+      "title": "Graphic Designer, Marketing Team, Fashion Brand - 24 Seven Talent",
+      "link": "https://www.linkedin.com/jobs/view/graphic-designer-marketing-team-fashion-brand-at-24-seven-talent-4490840130",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "15 hours ago",
+      "source": "24 Seven Talent"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Lead Visual Designer, Creative Studio - Cypress HCM",
+      "link": "https://www.linkedin.com/jobs/view/lead-visual-designer-creative-studio-at-cypress-hcm-4481689675",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "18 hours ago",
+      "source": "Cypress HCM"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Freelance Art Director - We Are Social",
+      "link": "https://www.linkedin.com/jobs/view/freelance-art-director-at-we-are-social-4475890010",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "14 hours ago",
+      "source": "We Are Social"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Art Director III - Pride Global",
+      "link": "https://www.linkedin.com/jobs/view/art-director-iii-at-pride-global-4500447851",
       "alert": false,
       "location": "Culver City, CA",
-      "date": "10 hours ago",
-      "source": "Prime Video & Amazon MGM Studios"
+      "date": "7 hours ago",
+      "source": "Pride Global"
     },
     {
       "platform": "LinkedIn",
-      "title": "Brand & Creative Lead - Varda Space Industries",
-      "link": "https://www.linkedin.com/jobs/view/brand-creative-lead-at-varda-space-industries-4491125894",
+      "title": "Digital Art Director - Harvey Nash",
+      "link": "https://www.linkedin.com/jobs/view/digital-art-director-at-harvey-nash-4499394814",
       "alert": false,
-      "location": "El Segundo, CA",
-      "date": "9 hours ago",
-      "source": "Varda Space Industries"
+      "location": "Culver City, CA",
+      "date": "6 hours ago",
+      "source": "Harvey Nash"
     },
     {
       "platform": "LinkedIn",
-      "title": "OluKai Vice President, Creative - OluKai",
-      "link": "https://www.linkedin.com/jobs/view/olukai-vice-president-creative-at-olukai-4491100242",
+      "title": "Art Director [AQ-30373] - Aquent",
+      "link": "https://www.linkedin.com/jobs/view/art-director-aq-30373-at-aquent-4498344121",
       "alert": false,
-      "location": "Irvine, CA",
-      "date": "11 hours ago",
-      "source": "OluKai"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Executive Director, Marketing and Creative Services - South Orange County Community College District",
-      "link": "https://www.linkedin.com/jobs/view/executive-director-marketing-and-creative-services-at-south-orange-county-community-college-district-4500055263",
-      "alert": false,
-      "location": "Irvine, CA",
+      "location": "Culver City, CA",
       "date": "3 hours ago",
-      "source": "South Orange County Community College District"
+      "source": "Aquent"
     },
     {
       "platform": "LinkedIn",
-      "title": "Sr Manager of Brand - VITAHUSTLE",
-      "link": "https://www.linkedin.com/jobs/view/sr-manager-of-brand-at-vitahustle-4499023682",
-      "alert": false,
-      "location": "El Segundo, CA",
-      "date": "4 hours ago",
-      "source": "VITAHUSTLE"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Designer, Brand Studio - Google",
-      "link": "https://www.linkedin.com/jobs/view/senior-designer-brand-studio-at-google-4497490754",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "22 minutes ago",
-      "source": "Google"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Head of Marketing - Stealth Company",
-      "link": "https://www.linkedin.com/jobs/view/head-of-marketing-at-stealth-company-4500084281",
+      "title": "Art Director - Harvey Nash",
+      "link": "https://www.linkedin.com/jobs/view/art-director-at-harvey-nash-4499397776",
       "alert": false,
       "location": "Culver City, CA",
-      "date": "1 hour ago",
-      "source": "Stealth Company"
+      "date": "7 hours ago",
+      "source": "Harvey Nash"
     },
     {
       "platform": "LinkedIn",
-      "title": "Senior Brand Director - Aventon",
-      "link": "https://www.linkedin.com/jobs/view/senior-brand-director-at-aventon-4497483134",
+      "title": "Sr. Brand Designer, Retail Experience, Ring Retail & Marketing - Amazon",
+      "link": "https://www.linkedin.com/jobs/view/sr-brand-designer-retail-experience-ring-retail-marketing-at-amazon-4479005067",
       "alert": false,
-      "location": "Brea, CA",
-      "date": "4 hours ago",
-      "source": "Aventon"
+      "location": "Santa Monica, CA",
+      "date": "11 hours ago",
+      "source": "Amazon"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Brand Designer, Devices Brand Studio - Amazon",
+      "link": "https://www.linkedin.com/jobs/view/brand-designer-devices-brand-studio-at-amazon-4483182201",
+      "alert": false,
+      "location": "Santa Monica, CA",
+      "date": "11 hours ago",
+      "source": "Amazon"
     },
     {
       "platform": "Central Casting",
@@ -236,92 +247,99 @@
       "alert": true
     },
     {
+      "platform": "Aquent",
+      "title": "Art Director, Social & New Product Development",
+      "link": "https://aquent.com/find-work/215042",
+      "alert": false,
+      "date": "Posted Dec 9, 2026"
+    },
+    {
       "platform": "UserInterviews",
-      "title": "Looking for people who pay UK bills and insurance!",
-      "link": "https://www.userinterviews.com/projects/04uqH5nWPQ/apply",
+      "title": "Cat owners: in-person chat about cat treats (Manayunk, Philadelphia)",
+      "link": "https://www.userinterviews.com/projects/86P7TcHQPg/apply",
+      "pay": "$100",
+      "duration": "90 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Dog owners: in-person chat about dog toys and chews (Manayunk, Philadelphia)",
+      "link": "https://www.userinterviews.com/projects/hjvvbbRGEA/apply",
+      "pay": "$100",
+      "duration": "90 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Let's Chat About Your Health and Insurance",
+      "link": "https://www.userinterviews.com/projects/Cv9zWApHkA/apply",
+      "pay": "$100",
+      "duration": "60 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who save for retirement!",
+      "link": "https://www.userinterviews.com/projects/q8yCQNcP0Q/apply",
       "pay": "$5",
-      "duration": "15 MIN",
+      "duration": "9 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Creative Designer Study!",
-      "link": "https://www.userinterviews.com/projects/x4dgRuCWZA/apply",
-      "pay": "$50",
-      "duration": "45 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Everyday Food and Drink Experiences",
-      "link": "https://www.userinterviews.com/projects/CV1fOY-YIw/apply",
-      "pay": "$15",
+      "title": "Looking for people who may buy a home!",
+      "link": "https://www.userinterviews.com/projects/H7wAZcRhRQ/apply",
+      "pay": "$5",
       "duration": "5 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "UserTesting test: Survey",
-      "link": "https://www.userinterviews.com/projects/G7MSGuZNuA/apply",
-      "pay": "$10",
-      "duration": "20 MIN",
+      "title": "Earn USD 20 for Sharing Your Opinions!",
+      "link": "https://www.userinterviews.com/projects/1BY9x7Z-0A/apply",
+      "pay": "$20",
+      "duration": "10 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for PARENTS of Young Kids to discuss shopping habits!",
-      "link": "https://www.userinterviews.com/projects/diHFH3E_vg/apply",
-      "pay": "$125",
-      "duration": "90 MIN",
-      "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Calling all glasses and sunglasses wearers in Australia!",
-      "link": "https://www.userinterviews.com/projects/T8qvuguI_A/apply",
-      "pay": "$80",
-      "duration": "60 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Texas diabetes care pros: tell us what really works, and try something new",
-      "link": "https://www.userinterviews.com/projects/CZ50uNm_iQ/apply",
-      "pay": "$50",
-      "duration": "60 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "We're looking for APPLICATION SECURITY and SECURITY LEADERS at mid-size and enterprise organizations that build software in-house.",
-      "link": "https://www.userinterviews.com/projects/_n1r1kRp8Q/apply",
-      "pay": "$150",
+      "title": "Informational Conversation",
+      "link": "https://www.userinterviews.com/projects/_DpyLn8eVw/apply",
+      "pay": "$75",
       "duration": "45 MIN",
       "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Task based",
-      "link": "https://www.userinterviews.com/projects/3FfPEMFe3g/apply",
-      "pay": "$20",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Fishing & Outdoor Gear \u2013 Share Your Thoughts!",
-      "link": "https://www.userinterviews.com/projects/xGJLdKVdbg/apply",
-      "pay": "$28",
-      "duration": "10 MIN",
+      "title": "Have opinions on current events? We want to hear from you!",
+      "link": "https://www.userinterviews.com/projects/hAgFmJOCBg/apply",
+      "pay": "$120",
+      "duration": "120 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Share your experience with product development platforms.",
+      "link": "https://www.userinterviews.com/projects/X6C3pzLxVA/apply",
+      "pay": "$200",
+      "duration": "20 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Tell me about your role",
+      "link": "https://www.userinterviews.com/projects/dmN-GvG87A/apply",
+      "pay": "$30",
+      "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -334,7 +352,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     "LinkedIn": {
       "status": "ok",
@@ -350,7 +368,7 @@
     },
     "Aquent": {
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     "Indeed": {
       "status": "ok",
