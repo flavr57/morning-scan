@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:22:20.101744+00:00",
+  "generated": "2026-12-12T06:19:27.786182+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -15,6 +15,18 @@
     },
     {
       "platform": "Project Casting",
+      "title": "$100/Day Latin Artist Music Video Los Angeles Casting Call",
+      "link": "https://projectcasting.com/job/100-day-latin-artist-music-video-los-angeles-casting-call",
+      "alert": true,
+      "pay": "$100",
+      "location": "Los Angeles, CA",
+      "date": "December 11, 2026",
+      "source": "EXO\u2019s Casting",
+      "short_description": "A cinematic music video for a major Latin artist is seeking male and female background actors to portray extras in fight scenes in Los Angeles, California.",
+      "production_type": "Music Video"
+    },
+    {
+      "platform": "Project Casting",
       "title": "Paid Streetwear Lookbook Casting Call for Models in Los Angeles",
       "link": "https://projectcasting.com/job/paid-streetwear-lookbook-casting-call-for-models-in-los-angeles",
       "alert": true,
@@ -25,104 +37,67 @@
       "production_type": "Modeling"
     },
     {
-      "platform": "Project Casting",
-      "title": "Movie Reboot Los Angeles Casting Call for Teen Actors",
-      "link": "https://projectcasting.com/job/movie-reboot-los-angeles-casting-call-for-teen-actors",
-      "alert": true,
-      "pay": "$",
-      "location": "Los Angeles, CA",
-      "date": "December 10, 2026",
-      "source": "Central casting",
-      "production_type": "TV & Video"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Event Staff Casting Call for Models and Hospitality Professionals",
-      "link": "https://projectcasting.com/job/event-staff-casting-call-for-models-and-hospitality-professionals",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
-      "date": "December 10, 2026",
-      "source": "The Allure Agency",
-      "short_description": "An upcoming event in San Francisco, California, is seeking professional and enthusiastic event staff for multiple hospitality positions, including model servers, greeters, coat check attendants, re...",
-      "production_type": "Live Event"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "\u201cLumens\u201d Horror Short Film Casting Call for Lead and Supporting Actors",
-      "link": "https://projectcasting.com/job/lumens-horror-short-film-casting-call-for-lead-and-supporting-actors",
-      "alert": true,
-      "pay": "$$",
-      "location": "Los Angeles, CA",
-      "date": "December 9, 2026",
-      "source": "M.A.D. House Productions",
-      "short_description": "An upcoming creature horror short film, \u201cLumens,\u201d is seeking male actors based in Los Angeles, California, for lead and supporting roles.",
-      "production_type": "Short Film"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "KL\u00c9RIFAI | PAID FEATURE MODEL CASTING",
-      "link": "https://projectcasting.com/job/klerifai-paid-feature-model-casting",
-      "alert": true,
-      "pay": "$$$",
-      "location": "Los Angeles, CA",
-      "date": "December 9, 2026",
-      "source": "Klerifai",
-      "production_type": "Modeling"
-    },
-    {
       "platform": "LinkedIn",
-      "title": "Creative Director, Brand - Womens - Arrowmac",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-brand-womens-at-arrowmac-4499752615",
-      "alert": false,
-      "location": "Orange County, CA",
-      "date": "9 hours ago",
-      "source": "Arrowmac"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Design \u2013 Color & Concept - Fabletics",
-      "link": "https://www.linkedin.com/jobs/view/director-design-%E2%80%93-color-concept-at-fabletics-4467486084",
-      "alert": false,
-      "location": "El Segundo, CA",
-      "date": "18 hours ago",
-      "source": "Fabletics"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Branding, Prints & Graphics - SKIMS",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-branding-prints-graphics-at-skims-4492284000",
+      "title": "Styling Director - Contemporary Womenswear Brand - Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/styling-director-contemporary-womenswear-brand-los-angeles-at-mode-executive-4500157134",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "15 hours ago",
+      "date": "16 hours ago",
+      "source": "Mode Executive"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Senior Director of Design -Kids - SKIMS",
+      "link": "https://www.linkedin.com/jobs/view/senior-director-of-design-kids-at-skims-4476513954",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "14 hours ago",
       "source": "SKIMS"
     },
     {
       "platform": "LinkedIn",
-      "title": "Senior Director, Global Consumer Products Creative - Mattel, Inc.",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-global-consumer-products-creative-at-mattel-inc-4501063250",
+      "title": "Director, Packaging and Creative Services - FAM Brands",
+      "link": "https://www.linkedin.com/jobs/view/director-packaging-and-creative-services-at-fam-brands-4499186165",
       "alert": false,
-      "location": "El Segundo, CA",
-      "date": "7 hours ago",
-      "source": "Mattel, Inc."
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Style Director - Arrowmac",
-      "link": "https://www.linkedin.com/jobs/view/style-director-at-arrowmac-4499784181",
-      "alert": false,
-      "location": "Orange County, CA",
-      "date": "6 hours ago",
-      "source": "Arrowmac"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Interactive Production & Licensed Games - Sony Pictures Entertainment",
-      "link": "https://www.linkedin.com/jobs/view/director-interactive-production-licensed-games-at-sony-pictures-entertainment-4500840989",
-      "alert": false,
-      "location": "Culver City, CA",
+      "location": "Los Angeles, CA",
       "date": "13 hours ago",
-      "source": "Sony Pictures Entertainment"
+      "source": "FAM Brands"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Head of Brand - Creator Marketing Platform - Three Pillars Recruiting",
+      "link": "https://www.linkedin.com/jobs/view/head-of-brand-creator-marketing-platform-at-three-pillars-recruiting-4437015449",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "7 hours ago",
+      "source": "Three Pillars Recruiting"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Creative Lead - Koala\u00ae",
+      "link": "https://www.linkedin.com/jobs/view/creative-lead-at-koala%C2%AE-4491681634",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "19 hours ago",
+      "source": "Koala\u00ae"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Head of Creator Content - System1",
+      "link": "https://www.linkedin.com/jobs/view/head-of-creator-content-at-system1-4482575806",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "17 hours ago",
+      "source": "System1"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Design Manager - Menswear - FAM Brands",
+      "link": "https://www.linkedin.com/jobs/view/design-manager-menswear-at-fam-brands-4499169778",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "13 hours ago",
+      "source": "FAM Brands"
     },
     {
       "platform": "LinkedIn",
@@ -130,35 +105,26 @@
       "link": "https://www.linkedin.com/jobs/view/director-global-content-tik-tok-shop-nyx-at-l-or%C3%A9al-4492857227",
       "alert": false,
       "location": "El Segundo, CA",
-      "date": "12 hours ago",
+      "date": "6 hours ago",
       "source": "L'Or\u00e9al"
     },
     {
       "platform": "LinkedIn",
-      "title": "directeur.trice de la conception de l\u2019engagement des joueurs / Engagement Design Director - Motive Studio",
-      "link": "https://www.linkedin.com/jobs/view/directeur-trice-de-la-conception-de-l%E2%80%99engagement-des-joueurs-engagement-design-director-at-motive-studio-4482271637",
+      "title": "Social Media Director \u2013 Fashion & Lifestyle Brand \u2013 Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/social-media-director-%E2%80%93-fashion-lifestyle-brand-%E2%80%93-los-angeles-at-mode-executive-4500155170",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "15 hours ago",
-      "source": "Motive Studio"
+      "date": "16 hours ago",
+      "source": "Mode Executive"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - Retail & Packaging - Syndicatebleu",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-retail-packaging-at-syndicatebleu-4499756963",
+      "title": "Sr. Director, Content - Adobe",
+      "link": "https://www.linkedin.com/jobs/view/sr-director-content-at-adobe-4500514795",
       "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "7 hours ago",
-      "source": "Syndicatebleu"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Sr. Mgr, Creative Strategy, BIL Labs, BIL US Labs - Amazon",
-      "link": "https://www.linkedin.com/jobs/view/sr-mgr-creative-strategy-bil-labs-bil-us-labs-at-amazon-4500878929",
-      "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "11 hours ago",
-      "source": "Amazon"
+      "location": "Culver City, CA",
+      "date": "6 hours ago",
+      "source": "Adobe"
     },
     {
       "platform": "Central Casting",
@@ -180,6 +146,20 @@
       "link": "https://blog.centralcasting.com/jobs-la/2026/black-rav-4-2020",
       "alert": false,
       "date": "November 11, 2026"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Heavily Tattooed Woman",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true,
+      "location": "Los Angeles, CA"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Bikers w/Motorcycles",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true,
+      "location": "Los Angeles, CA"
     },
     {
       "platform": "Everyset",
@@ -234,46 +214,53 @@
       "alert": true
     },
     {
-      "platform": "Everyset",
-      "title": "Parked Cars (Pre-2008)",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
-      "platform": "Everyset",
-      "title": "OPEN CASTING CALL - DISNEY (16+)",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
-      "platform": "Aquent",
-      "title": "Art Director, Social & New Product Development",
-      "link": "https://aquent.com/find-work/215042",
-      "alert": false,
-      "date": "Posted Dec 9, 2026"
+      "platform": "UserInterviews",
+      "title": "Looking for people who manage personal banking!",
+      "link": "https://www.userinterviews.com/projects/b5RwE8bBDg/apply",
+      "pay": "$1",
+      "duration": "1 MIN",
+      "source": "UserInterviews",
+      "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for children 5 and 6 years old to test a new children's app!",
-      "link": "https://www.userinterviews.com/projects/3vM7Fa49zA/apply",
+      "title": "Hobby Interview Study",
+      "link": "https://www.userinterviews.com/projects/V_jz-nC5ew/apply",
       "pay": "$100",
+      "duration": "60 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Do you drive a motorized vehicle (car, truck, etc)? If so, we want to hear from you!",
+      "link": "https://www.userinterviews.com/projects/ieUeaYklCg/apply",
+      "pay": "$250",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Middleware software decision-makers study",
+      "link": "https://www.userinterviews.com/projects/CtRq-MLfrw/apply",
+      "pay": "$150",
       "duration": "45 MIN",
       "source": "UserInterviews",
-      "alert": false
+      "alert": true
     },
     {
       "platform": "UserInterviews",
-      "title": "$50 - Get paid for your feedback about filing taxes!",
-      "link": "https://www.userinterviews.com/projects/nebG9AZjUg/apply",
-      "pay": "$50",
-      "duration": "30 MIN",
+      "title": "Information and Approaches to Patient Care",
+      "link": "https://www.userinterviews.com/projects/-lFOXeKZdQ/apply",
+      "pay": "$25",
+      "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who watch YouTube!",
-      "link": "https://www.userinterviews.com/projects/I1NCeTifnQ/apply",
+      "title": "What Makes Writing Work in a Presentation?",
+      "link": "https://www.userinterviews.com/projects/gF3agl8W3w/apply",
       "pay": "$10",
       "duration": "10 MIN",
       "source": "UserInterviews",
@@ -281,64 +268,37 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who watch YouTube!",
-      "link": "https://www.userinterviews.com/projects/5F0BL6qWYA/apply",
+      "title": "Information Services and Business Needs",
+      "link": "https://www.userinterviews.com/projects/ONZ5Wr2vjg/apply",
+      "pay": "$20",
+      "duration": "15 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Help us improve an IRS website!",
+      "link": "https://www.userinterviews.com/projects/81F6CImJGA/apply",
+      "pay": "$75",
+      "duration": "70 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "In-Person Chat About Outdoor Cooking & Recreation (Doraville, GA)",
+      "link": "https://www.userinterviews.com/projects/rc8O6A824g/apply",
+      "pay": "$200",
+      "duration": "45 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who want to share feedback on a product!",
+      "link": "https://www.userinterviews.com/projects/Y0T0FQJqTQ/apply",
       "pay": "$10",
       "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who watch YouTube!",
-      "link": "https://www.userinterviews.com/projects/Di-uExCJiA/apply",
-      "pay": "$10",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who watch YouTube!",
-      "link": "https://www.userinterviews.com/projects/QbrLFTa8qw/apply",
-      "pay": "$10",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who watch YouTube!",
-      "link": "https://www.userinterviews.com/projects/N2MgtlQ4Mg/apply",
-      "pay": "$10",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who borrow for business!",
-      "link": "https://www.userinterviews.com/projects/NGo4BsTG2Q/apply",
-      "pay": "$1",
-      "duration": "4 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who make financial decisions!",
-      "link": "https://www.userinterviews.com/projects/q52z8EQeCg/apply",
-      "pay": "$1",
-      "duration": "3 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who track their spending!",
-      "link": "https://www.userinterviews.com/projects/omWDc7qLeQ/apply",
-      "pay": "$1",
-      "duration": "3 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -351,7 +311,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 6
+      "count": 3
     },
     "LinkedIn": {
       "status": "ok",
@@ -367,7 +327,7 @@
     },
     "Aquent": {
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     "Indeed": {
       "status": "ok",
