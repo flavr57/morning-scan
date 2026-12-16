@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:18:38.572433+00:00",
+  "generated": "2026-12-16T21:30:08.181999+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -15,36 +15,43 @@
     },
     {
       "platform": "Project Casting",
-      "title": "New Balance Commercial Casting Call for Black Tennis Players",
-      "link": "https://projectcasting.com/job/new-balance-commercial-casting-call-for-black-tennis-players",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
-      "date": "December 15, 2026",
-      "source": "Casting By Anissa",
-      "production_type": "Commercials"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Global Fashion Magazine Editorial Casting Call for Couples",
-      "link": "https://projectcasting.com/job/global-fashion-magazine-editorial-casting-call-for-couples",
+      "title": "Casting call for Same-Sex Couples",
+      "link": "https://projectcasting.com/job/casting-call-for-same-sex-couples-2",
       "alert": true,
       "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 15, 2026",
-      "source": "Cearah Peck Casting",
-      "production_type": "Modeling"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "$9,000 Audio-speaker Company Commercial Cating Call for Women Aged 55-75",
-      "link": "https://projectcasting.com/job/9000-audio-speaker-company-commercial-cating-call-for-women-aged-55-75",
-      "alert": true,
-      "pay": "$9,000",
-      "location": "Los Angeles, CA",
-      "date": "December 14, 2026",
+      "date": "December 16, 2026",
       "source": "Lucky Tennyson Casting",
       "production_type": "Commercials"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "$3,500 Roller Skating Shoot Commercial Casting Call",
+      "link": "https://projectcasting.com/job/3500-roller-skating-shoot-commercial-casting-call",
+      "alert": true,
+      "pay": "$3,500",
+      "location": "Los Angeles, CA",
+      "date": "December 16, 2026",
+      "source": "Miami Talent Casting",
+      "production_type": "Commercials"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Senior Creative Director, Brand & Marketing - Funko",
+      "link": "https://www.linkedin.com/jobs/view/senior-creative-director-brand-marketing-at-funko-4461289703",
+      "alert": false,
+      "location": "Burbank, CA",
+      "date": "8 hours ago",
+      "source": "Funko"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Director, Product Design \u2013 Comms - Expedia Group",
+      "link": "https://www.linkedin.com/jobs/view/director-product-design-%E2%80%93-comms-at-expedia-group-4502101068",
+      "alert": false,
+      "location": "West Hollywood, CA",
+      "date": "14 hours ago",
+      "source": "Expedia Group"
     },
     {
       "platform": "LinkedIn",
@@ -52,7 +59,7 @@
       "link": "https://www.linkedin.com/jobs/view/director-of-video-social-content-at-melinda-maria-4501870268",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "4 hours ago",
+      "date": "19 hours ago",
       "source": "Melinda Maria"
     },
     {
@@ -61,17 +68,26 @@
       "link": "https://www.linkedin.com/jobs/view/director-of-content-at-lettrlabs-4503007630",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "4 hours ago",
+      "date": "20 hours ago",
       "source": "LettrLabs"
     },
     {
       "platform": "LinkedIn",
-      "title": "Experiential Director - IW Group Inc.",
-      "link": "https://www.linkedin.com/jobs/view/experiential-director-at-iw-group-inc-4501423900",
+      "title": "SVP, Experience Design & Innovation - GSW, powered by Syneos Health",
+      "link": "https://www.linkedin.com/jobs/view/svp-experience-design-innovation-at-gsw-powered-by-syneos-health-4486301830",
       "alert": false,
-      "location": "Los Angeles Metropolitan Area",
-      "date": "17 hours ago",
-      "source": "IW Group Inc."
+      "location": "Santa Monica, CA",
+      "date": "4 hours ago",
+      "source": "GSW, powered by Syneos Health"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Brand Director - TBWA\\Worldwide",
+      "link": "https://www.linkedin.com/jobs/view/brand-director-at-tbwa-worldwide-4502174261",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "3 hours ago",
+      "source": "TBWA\\Worldwide"
     },
     {
       "platform": "LinkedIn",
@@ -79,17 +95,26 @@
       "link": "https://www.linkedin.com/jobs/view/art-director-social-media-at-confidential-4502767941",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "7 hours ago",
+      "date": "22 hours ago",
       "source": "Confidential"
     },
     {
       "platform": "LinkedIn",
-      "title": "Marketing & Communications Manager - Stealth Mode",
-      "link": "https://www.linkedin.com/jobs/view/marketing-communications-manager-at-stealth-mode-4486499131",
+      "title": "Associate Creative Director (Organic Social) - We Are Social",
+      "link": "https://www.linkedin.com/jobs/view/associate-creative-director-organic-social-at-we-are-social-4450795046",
       "alert": false,
-      "location": "Gardena, CA",
-      "date": "18 hours ago",
-      "source": "Stealth Mode"
+      "location": "Los Angeles, CA",
+      "date": "8 hours ago",
+      "source": "We Are Social"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Social Media Director - Age of Learning",
+      "link": "https://www.linkedin.com/jobs/view/social-media-director-at-age-of-learning-4490522033",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "10 hours ago",
+      "source": "Age of Learning"
     },
     {
       "platform": "LinkedIn",
@@ -97,44 +122,8 @@
       "link": "https://www.linkedin.com/jobs/view/creative-strategy-lead-performance-marketing-at-suno-4501116641",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "52 minutes ago",
+      "date": "16 hours ago",
       "source": "Suno"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Live Programming - Lucas Museum of Narrative Art",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-live-programming-at-lucas-museum-of-narrative-art-4502793303",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "6 hours ago",
-      "source": "Lucas Museum of Narrative Art"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Brand Marketing Manager - EMERGING BLUE",
-      "link": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-emerging-blue-4484611894",
-      "alert": false,
-      "location": "Los Angeles Metropolitan Area",
-      "date": "11 hours ago",
-      "source": "EMERGING BLUE"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Manager, Performance Creative Strategy (Paid Media) - Suno",
-      "link": "https://www.linkedin.com/jobs/view/manager-performance-creative-strategy-paid-media-at-suno-4501120333",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "52 minutes ago",
-      "source": "Suno"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Marketing Manager - ONYX Motors",
-      "link": "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-onyx-motors-4501867250",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "4 hours ago",
-      "source": "ONYX Motors"
     },
     {
       "platform": "Central Casting",
@@ -217,10 +206,9 @@
     },
     {
       "platform": "Everyset",
-      "title": "Mansion Party - Fancy Guest w/New Luxury Car",
+      "title": "WGI Employee (FINANCE/LAWYER TYPES)",
       "link": "https://jobs.everyset.com/job-board",
-      "alert": true,
-      "location": "Los Angeles, CA"
+      "alert": true
     },
     {
       "platform": "Aquent",
@@ -231,90 +219,91 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Automated Insulin Delivery System Benefits",
-      "link": "https://www.userinterviews.com/projects/t2to8BBAcw/apply",
-      "pay": "$75",
-      "duration": "15 MIN",
+      "title": "Share Your First Impressions!",
+      "link": "https://www.userinterviews.com/projects/_O4bnLZMbQ/apply",
+      "pay": "$30",
+      "duration": "35 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Pregnancy App Experience Study",
-      "link": "https://www.userinterviews.com/projects/yM1YIBdqTg/apply",
-      "pay": "$25",
-      "duration": "29 MIN",
+      "title": "Share Your First Impressions!",
+      "link": "https://www.userinterviews.com/projects/4fhelEU5wA/apply",
+      "pay": "$30",
+      "duration": "35 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Everyday Driving Research Study",
-      "link": "https://www.userinterviews.com/projects/C0gkIYw2kA/apply",
-      "pay": "$125",
+      "title": "Share Your First Impressions!",
+      "link": "https://www.userinterviews.com/projects/iWjpQNRXHg/apply",
+      "pay": "$30",
+      "duration": "35 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Share Your First Impressions!",
+      "link": "https://www.userinterviews.com/projects/DI2fPzrBfQ/apply",
+      "pay": "$30",
+      "duration": "35 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for Investment Bankers! ($250-$325/hr depending on experience)",
+      "link": "https://www.userinterviews.com/projects/QCUJhaYsJg/apply",
+      "pay": "$250",
+      "duration": "60 MIN",
       "source": "UserInterviews",
       "alert": true
     },
     {
       "platform": "UserInterviews",
-      "title": "Seeking 18-45yo: your opinion on food & beverages!",
-      "link": "https://www.userinterviews.com/projects/ckT5OIK-OA/apply",
-      "pay": "$35",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Seeking 18-45yo: your opinion on food & beverages!",
-      "link": "https://www.userinterviews.com/projects/DGvURvX0OA/apply",
-      "pay": "$35",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Share Your Experiences in a Short Video Study",
-      "link": "https://www.userinterviews.com/projects/x7KWo4IOug/apply",
-      "pay": "$100",
+      "title": "Network & Security Pros - US/Europe",
+      "link": "https://www.userinterviews.com/projects/vRlqKuDUfA/apply",
+      "pay": "$30",
       "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Kr\u00f3tka ankieta o Twoich zakupach online (10 minut)",
-      "link": "https://www.userinterviews.com/projects/avmOU_VFGA/apply",
-      "pay": "$10",
-      "duration": "10 min",
+      "title": "Looking for people who use smart home devices!",
+      "link": "https://www.userinterviews.com/projects/D4Zj1zgwPA/apply",
+      "pay": "$1",
+      "duration": "16 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Accounting & Tax Professionals: Paid Product Feedback, $100/hr (Through Dec 22)",
-      "link": "https://www.userinterviews.com/projects/6fDdiBGqpg/apply",
-      "pay": "$100",
-      "duration": "60 MIN",
+      "title": "Looking for people who use smart home devices!",
+      "link": "https://www.userinterviews.com/projects/ofUMX5rxJg/apply",
+      "pay": "$1",
+      "duration": "30 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "UserTesting test: Survey",
-      "link": "https://www.userinterviews.com/projects/DYGYLmuHdA/apply",
-      "pay": "$4",
-      "duration": "20 MIN",
+      "title": "Looking for people who use smart home devices!",
+      "link": "https://www.userinterviews.com/projects/irrPBAk_uw/apply",
+      "pay": "$1",
+      "duration": "13 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "UserTesting test: Survey",
-      "link": "https://www.userinterviews.com/projects/x_rKSosrdQ/apply",
-      "pay": "$4",
-      "duration": "20 MIN",
+      "title": "Looking for people who use smart home devices!",
+      "link": "https://www.userinterviews.com/projects/7FPL6ExbBQ/apply",
+      "pay": "$1",
+      "duration": "7 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -327,7 +316,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     "LinkedIn": {
       "status": "ok",
