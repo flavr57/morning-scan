@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:31:02.454026+00:00",
+  "generated": "2026-12-16T06:18:38.572433+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -15,15 +15,25 @@
     },
     {
       "platform": "Project Casting",
-      "title": "\u201cCryobaby\u201d Short Film Casting Call",
-      "link": "https://projectcasting.com/job/cryobaby-short-film-casting-call",
+      "title": "New Balance Commercial Casting Call for Black Tennis Players",
+      "link": "https://projectcasting.com/job/new-balance-commercial-casting-call-for-black-tennis-players",
+      "alert": true,
+      "pay": "$",
+      "location": "California",
+      "date": "December 15, 2026",
+      "source": "Casting By Anissa",
+      "production_type": "Commercials"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Global Fashion Magazine Editorial Casting Call for Couples",
+      "link": "https://projectcasting.com/job/global-fashion-magazine-editorial-casting-call-for-couples",
       "alert": true,
       "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 14, 2026",
-      "source": "Alexa Najera",
-      "short_description": "An upcoming independent short film titled \u201cCryo Baby,\u201d directed by Alexa Najera, is seeking actors in Los Angeles, California.",
-      "production_type": "Short Film"
+      "date": "December 15, 2026",
+      "source": "Cearah Peck Casting",
+      "production_type": "Modeling"
     },
     {
       "platform": "Project Casting",
@@ -37,72 +47,22 @@
       "production_type": "Commercials"
     },
     {
-      "platform": "Project Casting",
-      "title": "$9,000 Audio-speaker Company Commercial Cating Call for Same-Sex Dads and Child",
-      "link": "https://projectcasting.com/job/9000-audio-speaker-company-commercial-cating-call-for-same-sex-dads-and-child",
-      "alert": true,
-      "pay": "$9,000",
-      "location": "Los Angeles, CA",
-      "date": "December 14, 2026",
-      "source": "Lucky Tennyson Casting",
-      "production_type": "Commercials"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "$100/Day Latin Artist Music Video Los Angeles Casting Call",
-      "link": "https://projectcasting.com/job/100-day-latin-artist-music-video-los-angeles-casting-call",
-      "alert": true,
-      "pay": "$100",
-      "location": "Los Angeles, CA",
-      "date": "December 11, 2026",
-      "source": "EXO\u2019s Casting",
-      "short_description": "A cinematic music video for a major Latin artist is seeking male and female background actors to portray extras in fight scenes in Los Angeles, California.",
-      "production_type": "Music Video"
-    },
-    {
       "platform": "LinkedIn",
-      "title": "Creative Director, Brand - Womens - Arrowmac",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-brand-womens-at-arrowmac-4501419107",
+      "title": "Director of Video & Social Content - Melinda Maria",
+      "link": "https://www.linkedin.com/jobs/view/director-of-video-social-content-at-melinda-maria-4501870268",
       "alert": false,
-      "location": "Orange County, CA",
-      "date": "8 hours ago",
-      "source": "Arrowmac"
+      "location": "Los Angeles Metropolitan Area",
+      "date": "4 hours ago",
+      "source": "Melinda Maria"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director, Growth - Jerry",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-growth-at-jerry-4500350234",
+      "title": "Director of Content - LettrLabs",
+      "link": "https://www.linkedin.com/jobs/view/director-of-content-at-lettrlabs-4503007630",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "12 hours ago",
-      "source": "Jerry"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Head of E-Commerce and Creative - Arebesk",
-      "link": "https://www.linkedin.com/jobs/view/head-of-e-commerce-and-creative-at-arebesk-4501258781",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "13 hours ago",
-      "source": "Arebesk"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Showrunner - YouTube - Dhar Mann Studios",
-      "link": "https://www.linkedin.com/jobs/view/showrunner-youtube-at-dhar-mann-studios-4501285500",
-      "alert": false,
-      "location": "Burbank, CA",
-      "date": "12 hours ago",
-      "source": "Dhar Mann Studios"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Style Director - Arrowmac",
-      "link": "https://www.linkedin.com/jobs/view/style-director-at-arrowmac-4501401925",
-      "alert": false,
-      "location": "Orange County, CA",
-      "date": "8 hours ago",
-      "source": "Arrowmac"
+      "date": "4 hours ago",
+      "source": "LettrLabs"
     },
     {
       "platform": "LinkedIn",
@@ -110,44 +70,71 @@
       "link": "https://www.linkedin.com/jobs/view/experiential-director-at-iw-group-inc-4501423900",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "4 hours ago",
+      "date": "17 hours ago",
       "source": "IW Group Inc."
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of West Coast Label Services, Digital Creative - Universal Music Group",
-      "link": "https://www.linkedin.com/jobs/view/head-of-west-coast-label-services-digital-creative-at-universal-music-group-4502246320",
+      "title": "Art Director, Social Media - Confidential",
+      "link": "https://www.linkedin.com/jobs/view/art-director-social-media-at-confidential-4502767941",
       "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "12 hours ago",
-      "source": "Universal Music Group"
+      "location": "Los Angeles Metropolitan Area",
+      "date": "7 hours ago",
+      "source": "Confidential"
     },
     {
       "platform": "LinkedIn",
-      "title": "Brand Marketing & Creative Manager - Stitch and Feather",
-      "link": "https://www.linkedin.com/jobs/view/brand-marketing-creative-manager-at-stitch-and-feather-4501416091",
+      "title": "Marketing & Communications Manager - Stealth Mode",
+      "link": "https://www.linkedin.com/jobs/view/marketing-communications-manager-at-stealth-mode-4486499131",
       "alert": false,
-      "location": "Orange County, CA",
-      "date": "8 hours ago",
-      "source": "Stitch and Feather"
+      "location": "Gardena, CA",
+      "date": "18 hours ago",
+      "source": "Stealth Mode"
     },
     {
       "platform": "LinkedIn",
-      "title": "Director Brand Strategy (Senior Strategist) - Dhar Mann Studios",
-      "link": "https://www.linkedin.com/jobs/view/director-brand-strategy-senior-strategist-at-dhar-mann-studios-4501283661",
+      "title": "Creative Strategy Lead, Performance Marketing - Suno",
+      "link": "https://www.linkedin.com/jobs/view/creative-strategy-lead-performance-marketing-at-suno-4501116641",
       "alert": false,
-      "location": "Burbank, CA",
-      "date": "12 hours ago",
-      "source": "Dhar Mann Studios"
+      "location": "Los Angeles, CA",
+      "date": "52 minutes ago",
+      "source": "Suno"
     },
     {
       "platform": "LinkedIn",
-      "title": "Director of Communications - UC Irvine",
-      "link": "https://www.linkedin.com/jobs/view/director-of-communications-at-uc-irvine-4493960101",
+      "title": "Senior Director, Live Programming - Lucas Museum of Narrative Art",
+      "link": "https://www.linkedin.com/jobs/view/senior-director-live-programming-at-lucas-museum-of-narrative-art-4502793303",
       "alert": false,
-      "location": "Irvine, CA",
-      "date": "49 minutes ago",
-      "source": "UC Irvine"
+      "location": "Los Angeles, CA",
+      "date": "6 hours ago",
+      "source": "Lucas Museum of Narrative Art"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Brand Marketing Manager - EMERGING BLUE",
+      "link": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-emerging-blue-4484611894",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "11 hours ago",
+      "source": "EMERGING BLUE"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Manager, Performance Creative Strategy (Paid Media) - Suno",
+      "link": "https://www.linkedin.com/jobs/view/manager-performance-creative-strategy-paid-media-at-suno-4501120333",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "52 minutes ago",
+      "source": "Suno"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Senior Marketing Manager - ONYX Motors",
+      "link": "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-onyx-motors-4501867250",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "4 hours ago",
+      "source": "ONYX Motors"
     },
     {
       "platform": "Central Casting",
@@ -169,6 +156,18 @@
       "link": "https://blog.centralcasting.com/jobs-la/2026/black-rav-4-2020",
       "alert": false,
       "date": "November 11, 2026"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Various finance and bank BG roles",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
+    },
+    {
+      "platform": "Everyset",
+      "title": "Various Bank BG Roles",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
     },
     {
       "platform": "Everyset",
@@ -224,105 +223,98 @@
       "location": "Los Angeles, CA"
     },
     {
-      "platform": "Everyset",
-      "title": "Mansion Party - Fancy Guest",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true,
-      "location": "Los Angeles, CA"
-    },
-    {
-      "platform": "Everyset",
-      "title": "WGI Employee (FINANCE/LAWYER TYPES)",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
+      "platform": "Aquent",
+      "title": "Freelance - Senior Art Director (Social-First, Beauty & Luxury)",
+      "link": "https://aquent.com/find-work/215144",
+      "alert": false,
+      "date": "Posted Dec 15, 2026"
     },
     {
       "platform": "UserInterviews",
-      "title": "Brokers, We Need You!",
-      "link": "https://www.userinterviews.com/projects/YiBE_Rv4SA/apply",
-      "pay": "$70",
-      "duration": "10 MIN",
+      "title": "Automated Insulin Delivery System Benefits",
+      "link": "https://www.userinterviews.com/projects/t2to8BBAcw/apply",
+      "pay": "$75",
+      "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Share your perspective as a marketer",
-      "link": "https://www.userinterviews.com/projects/ehioQXpI2A/apply",
+      "title": "Pregnancy App Experience Study",
+      "link": "https://www.userinterviews.com/projects/yM1YIBdqTg/apply",
       "pay": "$25",
+      "duration": "29 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Everyday Driving Research Study",
+      "link": "https://www.userinterviews.com/projects/C0gkIYw2kA/apply",
+      "pay": "$125",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Seeking 18-45yo: your opinion on food & beverages!",
+      "link": "https://www.userinterviews.com/projects/ckT5OIK-OA/apply",
+      "pay": "$35",
       "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/ApWO-DaQ6A/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
+      "title": "Seeking 18-45yo: your opinion on food & beverages!",
+      "link": "https://www.userinterviews.com/projects/DGvURvX0OA/apply",
+      "pay": "$35",
+      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/TUXvBJXFMQ/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
+      "title": "Share Your Experiences in a Short Video Study",
+      "link": "https://www.userinterviews.com/projects/x7KWo4IOug/apply",
+      "pay": "$100",
+      "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/hJ-njBenuw/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
+      "title": "Kr\u00f3tka ankieta o Twoich zakupach online (10 minut)",
+      "link": "https://www.userinterviews.com/projects/avmOU_VFGA/apply",
+      "pay": "$10",
+      "duration": "10 min",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/3eDFPXxj2Q/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
+      "title": "Accounting & Tax Professionals: Paid Product Feedback, $100/hr (Through Dec 22)",
+      "link": "https://www.userinterviews.com/projects/6fDdiBGqpg/apply",
+      "pay": "$100",
+      "duration": "60 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/3bGXzO9MPg/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
+      "title": "UserTesting test: Survey",
+      "link": "https://www.userinterviews.com/projects/DYGYLmuHdA/apply",
+      "pay": "$4",
+      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/uP10h5jNCg/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/expKhN-K3w/apply",
-      "pay": "$5",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Small Business Owners: How Do You Hire?",
-      "link": "https://www.userinterviews.com/projects/6V17U7ZOuA/apply",
-      "pay": "$50",
-      "duration": "30 MIN",
+      "title": "UserTesting test: Survey",
+      "link": "https://www.userinterviews.com/projects/x_rKSosrdQ/apply",
+      "pay": "$4",
+      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -335,7 +327,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     "LinkedIn": {
       "status": "ok",
@@ -351,7 +343,7 @@
     },
     "Aquent": {
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     "Indeed": {
       "status": "ok",
