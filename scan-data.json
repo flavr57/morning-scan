@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:11:38.860758+00:00",
+  "generated": "2026-12-18T17:58:37.721073+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -15,115 +15,137 @@
     },
     {
       "platform": "Project Casting",
-      "title": "Casting call for Same-Sex Couples",
-      "link": "https://projectcasting.com/job/casting-call-for-same-sex-couples-2",
+      "title": "Dance Audition Notice in Los Angeles",
+      "link": "https://projectcasting.com/job/dance-audition-notice-in-los-angeles",
       "alert": true,
       "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 16, 2026",
-      "source": "Lucky Tennyson Casting",
-      "production_type": "Commercials"
+      "date": "December 17, 2026",
+      "source": "Blue13 Dance Company",
+      "production_type": "Theater"
     },
     {
       "platform": "Project Casting",
-      "title": "$3,500 Roller Skating Shoot Commercial Casting Call",
-      "link": "https://projectcasting.com/job/3500-roller-skating-shoot-commercial-casting-call",
+      "title": "Seeking Real People willing to share Healthcare stories",
+      "link": "https://projectcasting.com/job/seeking-real-people-willing-to-share-healthcare-stories",
       "alert": true,
-      "pay": "$3,500",
+      "pay": "$$",
+      "location": "California",
+      "date": "December 17, 2026",
+      "source": "Bay Package Productions",
+      "production_type": "Social Media Content"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Athleisure Brand Launch Photo Shoot",
+      "link": "https://projectcasting.com/job/athleisure-brand-launch-photo-shoot",
+      "alert": true,
+      "pay": "$",
+      "location": "California",
+      "date": "December 17, 2026",
+      "source": "Downtown Dolls",
+      "production_type": "Modeling"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "1969 Period Feature Film Los Angeles Open Casting Call",
+      "link": "https://projectcasting.com/job/1969-period-feature-film-los-angeles-open-casting-call",
+      "alert": true,
+      "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 16, 2026",
-      "source": "Miami Talent Casting",
-      "production_type": "Commercials"
+      "date": "December 17, 2026",
+      "source": "Bill Marinella Casting",
+      "production_type": "Feature Film"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director - BBDO Worldwide",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-at-bbdo-worldwide-4478121773",
+      "title": "Creative Director - Large Scale Events - Tomorrow Recruitment Ltd | B Corp\u2122",
+      "link": "https://www.linkedin.com/jobs/view/creative-director-large-scale-events-at-tomorrow-recruitment-ltd-b-corp%E2%84%A2-4502526847",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "2 hours ago",
+      "source": "Tomorrow Recruitment Ltd | B Corp\u2122"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Design Director - Delta Galil Industries",
+      "link": "https://www.linkedin.com/jobs/view/design-director-at-delta-galil-industries-4479852318",
       "alert": false,
       "location": "Los Angeles, CA",
       "date": "8 hours ago",
-      "source": "BBDO Worldwide"
+      "source": "Delta Galil Industries"
     },
     {
       "platform": "LinkedIn",
-      "title": "Associate Director, Creative - Fenwick & West",
-      "link": "https://www.linkedin.com/jobs/view/associate-director-creative-at-fenwick-west-4493439393",
-      "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "3 hours ago",
-      "source": "Fenwick & West"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director- Global Content, Tik Tok Shop (NYX) - L'Or\u00e9al",
-      "link": "https://www.linkedin.com/jobs/view/director-global-content-tik-tok-shop-nyx-at-l-or%C3%A9al-4492857227",
-      "alert": false,
-      "location": "El Segundo, CA",
-      "date": "7 hours ago",
-      "source": "L'Or\u00e9al"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Divisional Creative Art Lead- 11-001 - SC/ Southern CA Divisional Headquarters - The Salvation Army Southern California",
-      "link": "https://www.linkedin.com/jobs/view/divisional-creative-art-lead-11-001-sc-southern-ca-divisional-headquarters-at-the-salvation-army-southern-california-4502317899",
-      "alert": false,
-      "location": "Carson, CA",
-      "date": "18 hours ago",
-      "source": "The Salvation Army Southern California"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director of Social Media - Everlane",
-      "link": "https://www.linkedin.com/jobs/view/director-of-social-media-at-everlane-4503427358",
+      "title": "Group Design Director, Brand Experience - Team One",
+      "link": "https://www.linkedin.com/jobs/view/group-design-director-brand-experience-at-team-one-4469058638",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "13 hours ago",
-      "source": "Everlane"
+      "date": "23 hours ago",
+      "source": "Team One"
     },
     {
       "platform": "LinkedIn",
-      "title": "Brand Director - TBWA\\Worldwide",
-      "link": "https://www.linkedin.com/jobs/view/brand-director-at-tbwa-worldwide-4502174261",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "1 day ago",
-      "source": "TBWA\\Worldwide"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director of Marketing & Communications - Green Dot Public Schools California",
-      "link": "https://www.linkedin.com/jobs/view/director-of-marketing-communications-at-green-dot-public-schools-california-4482162890",
+      "title": "Sr. Director of Brand Marketing - Creative People",
+      "link": "https://www.linkedin.com/jobs/view/sr-director-of-brand-marketing-at-creative-people-4502024584",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "12 hours ago",
-      "source": "Green Dot Public Schools California"
+      "date": "22 hours ago",
+      "source": "Creative People"
     },
     {
       "platform": "LinkedIn",
-      "title": "Vice President (M+I), Social Media & Content - Allison Worldwide",
-      "link": "https://www.linkedin.com/jobs/view/vice-president-m%2Bi-social-media-content-at-allison-worldwide-4478120370",
+      "title": "Senior Manager Ecommerce - The Workshop LA",
+      "link": "https://www.linkedin.com/jobs/view/senior-manager-ecommerce-at-the-workshop-la-4502902796",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "16 hours ago",
+      "source": "The Workshop LA"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Social Media Manager - Apres Nail",
+      "link": "https://www.linkedin.com/jobs/view/social-media-manager-at-apres-nail-4503057417",
+      "alert": false,
+      "location": "City of Industry, CA",
+      "date": "9 hours ago",
+      "source": "Apres Nail"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "VP, Digital (Health) - Mondo",
+      "link": "https://www.linkedin.com/jobs/view/vp-digital-health-at-mondo-4504123034",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "2 hours ago",
+      "source": "Mondo"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Digital Social Lead - Fox Television Stations",
+      "link": "https://www.linkedin.com/jobs/view/digital-social-lead-at-fox-television-stations-4462451934",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "4 hours ago",
+      "source": "Fox Television Stations"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Marketing Manager - Resolution Economics",
+      "link": "https://www.linkedin.com/jobs/view/marketing-manager-at-resolution-economics-4483904488",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "21 hours ago",
+      "source": "Resolution Economics"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Senior Manager, Global Digital and Social Marketing - Franchise - Sony Pictures Entertainment",
+      "link": "https://www.linkedin.com/jobs/view/senior-manager-global-digital-and-social-marketing-franchise-at-sony-pictures-entertainment-4487553196",
       "alert": false,
       "location": "Culver City, CA",
-      "date": "1 day ago",
-      "source": "Allison Worldwide"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Creative Manager - FBT Gibbons",
-      "link": "https://www.linkedin.com/jobs/view/creative-manager-at-fbt-gibbons-4470656689",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "3 hours ago",
-      "source": "FBT Gibbons"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Live Programming - Lucas Museum of Narrative Art",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-live-programming-at-lucas-museum-of-narrative-art-4502793303",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "19 hours ago",
-      "source": "Lucas Museum of Narrative Art"
+      "date": "8 hours ago",
+      "source": "Sony Pictures Entertainment"
     },
     {
       "platform": "Central Casting",
@@ -145,6 +167,12 @@
       "link": "https://blog.centralcasting.com/jobs-la/2026/black-rav-4-2020",
       "alert": false,
       "date": "November 11, 2026"
+    },
+    {
+      "platform": "Everyset",
+      "title": "Bank Customers",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
     },
     {
       "platform": "Everyset",
@@ -205,98 +233,92 @@
       "location": "Los Angeles, CA"
     },
     {
-      "platform": "Everyset",
-      "title": "WGI Employee (FINANCE/LAWYER TYPES)",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
       "platform": "UserInterviews",
-      "title": "Comparing web page variations",
-      "link": "https://www.userinterviews.com/projects/pf0xD97kjw/apply",
-      "pay": "$15",
-      "duration": "15 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Your experience in the selection of a data quality and/or governance vendor",
-      "link": "https://www.userinterviews.com/projects/9tDMO0ur3A/apply",
-      "pay": "$35",
-      "duration": "10 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Understanding your workflow",
-      "link": "https://www.userinterviews.com/projects/DTgOhYzWhw/apply",
+      "title": "Reactions to help docs",
+      "link": "https://www.userinterviews.com/projects/2C_3E7mB0A/apply",
       "pay": "$40",
-      "duration": "18 MIN",
+      "duration": "13 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/jlv47RchHw/apply",
+      "title": "Is your AA home insurance coming up for renewal? $60 for 40mins",
+      "link": "https://www.userinterviews.com/projects/eShmCI-sZA/apply",
+      "pay": "$60",
+      "duration": "40min",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Is your Tesco home insurance coming up for renewal? $60 for 40mins",
+      "link": "https://www.userinterviews.com/projects/JmAzxMM3Sw/apply",
+      "pay": "$60",
+      "duration": "40min",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Is your Allianz home insurance coming up for renewal? $60 for 40mins",
+      "link": "https://www.userinterviews.com/projects/7gpZH35k7A/apply",
+      "pay": "$60",
+      "duration": "40min",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who live in Europe and send money abroad!",
+      "link": "https://www.userinterviews.com/projects/vKS9H2oMwA/apply",
+      "pay": "$1",
+      "duration": "5 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who live in Europe and send money abroad!",
+      "link": "https://www.userinterviews.com/projects/i8AR2gO0BA/apply",
+      "pay": "$1",
+      "duration": "5 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who live in Europe and send money abroad!",
+      "link": "https://www.userinterviews.com/projects/79OyFUaVSQ/apply",
+      "pay": "$1",
+      "duration": "5 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who live in Europe and send money abroad!",
+      "link": "https://www.userinterviews.com/projects/h7DOYTjY-Q/apply",
+      "pay": "$1",
+      "duration": "5 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who shop online!",
+      "link": "https://www.userinterviews.com/projects/uhDV6fqtbA/apply",
+      "pay": "$1",
+      "duration": "1 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who shop online for groceries!",
+      "link": "https://www.userinterviews.com/projects/WeiKfrcc4w/apply",
       "pay": "$1",
       "duration": "2 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Survey",
-      "link": "https://www.userinterviews.com/projects/YWO6YVbf3Q/apply",
-      "pay": "$5",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "E Ink Tablet User Research \u2013 US Participants",
-      "link": "https://www.userinterviews.com/projects/L7XiTUPNUQ/apply",
-      "pay": "$65",
-      "duration": "90 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Teachers: Tell about how you swap ideas and tools with colleagues",
-      "link": "https://www.userinterviews.com/projects/XkKfes41tg/apply",
-      "pay": "$45",
-      "duration": "45 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Love Sports and Gaming Apps? Make Their User Journey Even Better!",
-      "link": "https://www.userinterviews.com/projects/yzID9VDZrw/apply",
-      "pay": "$45",
-      "duration": "45 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Task based",
-      "link": "https://www.userinterviews.com/projects/g4sy97bnFA/apply",
-      "pay": "$50",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "UserTesting test: Task based",
-      "link": "https://www.userinterviews.com/projects/MUWnJiSxFA/apply",
-      "pay": "$50",
-      "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -309,7 +331,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     "LinkedIn": {
       "status": "ok",
