@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:26:41.464105+00:00",
+  "generated": "2026-12-20T17:36:11.445896+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -91,96 +91,6 @@
       "production_type": "Modeling"
     },
     {
-      "platform": "LinkedIn",
-      "title": "Director of Content - Tower 28 Beauty, Inc.",
-      "link": "https://www.linkedin.com/jobs/view/director-of-content-at-tower-28-beauty-inc-4504181267",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "18 hours ago",
-      "source": "Tower 28 Beauty, Inc."
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Art Director - Sphere Entertainment Co.",
-      "link": "https://www.linkedin.com/jobs/view/senior-art-director-at-sphere-entertainment-co-4503336366",
-      "alert": false,
-      "location": "Los Angeles Metropolitan Area",
-      "date": "12 hours ago",
-      "source": "Sphere Entertainment Co."
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director of Brand Marketing - Apres Nail",
-      "link": "https://www.linkedin.com/jobs/view/director-of-brand-marketing-at-apres-nail-4496026181",
-      "alert": false,
-      "location": "City of Industry, CA",
-      "date": "6 hours ago",
-      "source": "Apres Nail"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Content Manager - Capital Group",
-      "link": "https://www.linkedin.com/jobs/view/content-manager-at-capital-group-4502990649",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "19 hours ago",
-      "source": "Capital Group"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Manager, UCAN Marketing - Live Title Creative - Netflix",
-      "link": "https://www.linkedin.com/jobs/view/manager-ucan-marketing-live-title-creative-at-netflix-4453017352",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "7 hours ago",
-      "source": "Netflix"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Associate Creative Director - Insight Global",
-      "link": "https://www.linkedin.com/jobs/view/associate-creative-director-at-insight-global-4503308774",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "16 hours ago",
-      "source": "Insight Global"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Sr. Creative Strategist - Sans",
-      "link": "https://www.linkedin.com/jobs/view/sr-creative-strategist-at-sans-4495279379",
-      "alert": false,
-      "location": "Culver City, CA",
-      "date": "5 hours ago",
-      "source": "Sans"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Manager, Social Media Strategy - Parachute Home",
-      "link": "https://www.linkedin.com/jobs/view/senior-manager-social-media-strategy-at-parachute-home-4504147633",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "22 hours ago",
-      "source": "Parachute Home"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Vice President, Marketing, Game Show Group - Sony Pictures Entertainment",
-      "link": "https://www.linkedin.com/jobs/view/vice-president-marketing-game-show-group-at-sony-pictures-entertainment-4504355734",
-      "alert": false,
-      "location": "Culver City, CA",
-      "date": "55 minutes ago",
-      "source": "Sony Pictures Entertainment"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Associate Creative Director (Sports, Fandoms &amp; Experiences, Brand) [AQ-31638] - Aquent",
-      "link": "https://www.linkedin.com/jobs/view/associate-creative-director-sports-fandoms-amp-experiences-brand-aq-31638-at-aquent-4502584242",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "11 hours ago",
-      "source": "Aquent"
-    },
-    {
       "platform": "Central Casting",
       "title": "Union and Non Union Submissions Cars",
       "link": "https://blog.centralcasting.com/jobs-la/2026/union-and-non-union-submissions-cars",
@@ -267,6 +177,15 @@
     },
     {
       "platform": "UserInterviews",
+      "title": "Litigation Funding Opportunity Assessment",
+      "link": "https://www.userinterviews.com/projects/lGb8E4o6Ww/apply",
+      "pay": "$125",
+      "duration": "60 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
       "title": "Paid 30-min call: how manufacturers handle product compliance requests",
       "link": "https://www.userinterviews.com/projects/1qY5s9LYlA/apply",
       "pay": "$100",
@@ -294,28 +213,10 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Comment vous prenez vos d\u00e9cisions au quotidien",
-      "link": "https://www.userinterviews.com/projects/DBCLDV-4cA/apply",
-      "pay": "$60",
-      "duration": "30 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
       "title": "Kids, Toys and Play",
       "link": "https://www.userinterviews.com/projects/bxtNHEO0DQ/apply",
       "pay": "$25",
       "duration": "47 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who make health decisions!",
-      "link": "https://www.userinterviews.com/projects/CABHJDkjNg/apply",
-      "pay": "$5",
-      "duration": "15 MIN",
       "source": "UserInterviews",
       "alert": false
     },
@@ -330,6 +231,24 @@
     },
     {
       "platform": "UserInterviews",
+      "title": "Share Your Thoughts on a Digital Feature",
+      "link": "https://www.userinterviews.com/projects/9IgyuGRX5A/apply",
+      "pay": "$44",
+      "duration": "28 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Your Family\u2019s Health Decisions",
+      "link": "https://www.userinterviews.com/projects/e4S85CC4Jg/apply",
+      "pay": "$55",
+      "duration": "42 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
       "title": "Tax forms and filing",
       "link": "https://www.userinterviews.com/projects/1FFuYu2amA/apply",
       "pay": "$150",
@@ -339,24 +258,17 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Paid Survey: TX Integrated Physics/Chemistry Teachers",
-      "link": "https://www.userinterviews.com/projects/qH1zQFHp7A/apply",
-      "pay": "$40",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "How Decisions Get Made at Work",
-      "link": "https://www.userinterviews.com/projects/crqAPOp2rQ/apply",
-      "pay": "$38",
-      "duration": "31 MIN",
+      "title": "$35+ f\u00fcr ca. 30 Minuten: Teste digitale Services f\u00fcr Auslandsgesch\u00e4ft! [Deutschland]",
+      "link": "https://www.userinterviews.com/projects/bxsR-V-R-Q/apply",
+      "pay": "$35",
+      "duration": "30 Min",
       "source": "UserInterviews",
       "alert": false
     }
   ],
-  "errors": {},
+  "errors": {
+    "LinkedIn": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=brand+designer+contract&location=Los+Angeles%2C+CA&f_TPR=r86400&start=0"
+  },
   "platforms": {
     "eBay": {
       "status": "ok",
@@ -367,8 +279,8 @@
       "count": 8
     },
     "LinkedIn": {
-      "status": "ok",
-      "count": 10
+      "status": "error",
+      "count": 0
     },
     "Central Casting": {
       "status": "ok",
