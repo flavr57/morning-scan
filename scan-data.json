@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T19:26:36.088011+00:00",
+  "generated": "2026-12-24T19:22:00.359642+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
@@ -12,6 +12,17 @@
       "date": "December 22, 2026",
       "source": "Mark Mullen & Associates Casting",
       "production_type": "Commercials"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Moonslice Beauty",
+      "link": "https://projectcasting.com/job/moonslice-beauty",
+      "alert": true,
+      "pay": "$",
+      "location": "Los Angeles, CA",
+      "date": "December 23, 2026",
+      "source": "Moon Slice Beauty",
+      "production_type": "Influencer"
     },
     {
       "platform": "Project Casting",
@@ -69,105 +80,94 @@
       "production_type": "Events"
     },
     {
-      "platform": "Project Casting",
-      "title": "Los Angeles Extras Casting Call for Unique Faces and Distinctive Character...",
-      "link": "https://projectcasting.com/job/los-angeles-extras-casting-call-for-unique-faces-and-distinctive-character-types",
-      "alert": true,
-      "pay": "$",
+      "platform": "LinkedIn",
+      "title": "Director, Marketing Creative Direction - Unpublished R&D Product - Riot Games",
+      "link": "https://www.linkedin.com/jobs/view/director-marketing-creative-direction-unpublished-r-d-product-at-riot-games-4495422840",
+      "alert": false,
       "location": "Los Angeles, CA",
-      "date": "December 22, 2026",
-      "source": "Bill Marinella Casting",
-      "production_type": "Feature Film"
+      "date": "1 hour ago",
+      "source": "Riot Games"
     },
     {
       "platform": "LinkedIn",
-      "title": "Creative Director- Healthcare OR Medical Devices - Sumeru Inc",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-healthcare-or-medical-devices-at-sumeru-inc-4504699829",
+      "title": "Marketing Creative Director III - Riot Games",
+      "link": "https://www.linkedin.com/jobs/view/marketing-creative-director-iii-at-riot-games-4495434209",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "4 hours ago",
+      "source": "Riot Games"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Styling Director - Contemporary Womenswear Brand - Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/styling-director-contemporary-womenswear-brand-los-angeles-at-mode-executive-4504995781",
+      "alert": false,
+      "location": "Los Angeles Metropolitan Area",
+      "date": "3 hours ago",
+      "source": "Mode Executive"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Head of Brand - Creator Marketing Platform - Three Pillars Recruiting",
+      "link": "https://www.linkedin.com/jobs/view/head-of-brand-creator-marketing-platform-at-three-pillars-recruiting-4437015449",
       "alert": false,
       "location": "Los Angeles, CA",
       "date": "2 hours ago",
-      "source": "Sumeru Inc"
+      "source": "Three Pillars Recruiting"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of Campaign, Adobe Creative - Adobe",
-      "link": "https://www.linkedin.com/jobs/view/head-of-campaign-adobe-creative-at-adobe-4487682789",
+      "title": "Brand & Creative Lead - Varda Space Industries",
+      "link": "https://www.linkedin.com/jobs/view/brand-creative-lead-at-varda-space-industries-4506198041",
       "alert": false,
-      "location": "Culver City, CA",
-      "date": "10 hours ago",
-      "source": "Adobe"
+      "location": "El Segundo, CA",
+      "date": "3 hours ago",
+      "source": "Varda Space Industries"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head of Copy, Adobe Creative - Adobe",
-      "link": "https://www.linkedin.com/jobs/view/head-of-copy-adobe-creative-at-adobe-4487679833",
+      "title": "Sr Director of Brand for D2C Skincare Brand (LA-based only, hybrid) - Paired",
+      "link": "https://www.linkedin.com/jobs/view/sr-director-of-brand-for-d2c-skincare-brand-la-based-only-hybrid-at-paired-4503852543",
       "alert": false,
-      "location": "Culver City, CA",
-      "date": "10 hours ago",
-      "source": "Adobe"
+      "location": "Los Angeles, CA",
+      "date": "20 hours ago",
+      "source": "Paired"
     },
     {
       "platform": "LinkedIn",
-      "title": "Content Director - Rael",
-      "link": "https://www.linkedin.com/jobs/view/content-director-at-rael-4502480188",
+      "title": "Social Media Director \u2013 Fashion & Lifestyle Brand \u2013 Los Angeles - Mode Executive",
+      "link": "https://www.linkedin.com/jobs/view/social-media-director-%E2%80%93-fashion-lifestyle-brand-%E2%80%93-los-angeles-at-mode-executive-4505208333",
       "alert": false,
-      "location": "Culver City, CA",
-      "date": "23 hours ago",
-      "source": "Rael"
+      "location": "Los Angeles, CA",
+      "date": "3 hours ago",
+      "source": "Mode Executive"
     },
     {
       "platform": "LinkedIn",
-      "title": "Director, Creative Operations - Film - FIGS",
-      "link": "https://www.linkedin.com/jobs/view/director-creative-operations-film-at-figs-4497260145",
+      "title": "Senior Director, Social & Video - FOX Sports",
+      "link": "https://www.linkedin.com/jobs/view/senior-director-social-video-at-fox-sports-4498104533",
       "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "4 hours ago",
-      "source": "FIGS"
+      "location": "Los Angeles, CA",
+      "date": "6 hours ago",
+      "source": "FOX Sports"
     },
     {
       "platform": "LinkedIn",
-      "title": "Art Director, Social Media - Confidential",
-      "link": "https://www.linkedin.com/jobs/view/art-director-social-media-at-confidential-4505974761",
+      "title": "VP, Agency Marketing and Communications - Movers+Shakers",
+      "link": "https://www.linkedin.com/jobs/view/vp-agency-marketing-and-communications-at-movers%2Bshakers-4504965224",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "1 hour ago",
-      "source": "Confidential"
+      "date": "14 hours ago",
+      "source": "Movers+Shakers"
     },
     {
       "platform": "LinkedIn",
-      "title": "VP, Original Programming - Starz",
-      "link": "https://www.linkedin.com/jobs/view/vp-original-programming-at-starz-4489916090",
-      "alert": false,
-      "location": "Santa Monica, CA",
-      "date": "9 hours ago",
-      "source": "Starz"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Marketing - CIM Group",
-      "link": "https://www.linkedin.com/jobs/view/director-marketing-at-cim-group-4497258725",
+      "title": "Senior Art Director - Cider",
+      "link": "https://www.linkedin.com/jobs/view/senior-art-director-at-cider-4495071505",
       "alert": false,
       "location": "Los Angeles, CA",
-      "date": "10 hours ago",
-      "source": "CIM Group"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Multimedia Manager - Troutman Pepper Locke LLP",
-      "link": "https://www.linkedin.com/jobs/view/multimedia-manager-at-troutman-pepper-locke-llp-4505487741",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "19 hours ago",
-      "source": "Troutman Pepper Locke LLP"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Head of Music, Twitch - GamersVue",
-      "link": "https://www.linkedin.com/jobs/view/head-of-music-twitch-at-gamersvue-4503835434",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "1 hour ago",
-      "source": "GamersVue"
+      "date": "18 hours ago",
+      "source": "Cider"
     },
     {
       "platform": "Central Casting",
@@ -199,12 +199,6 @@
     {
       "platform": "Everyset",
       "title": "Various business and cop roles",
-      "link": "https://jobs.everyset.com/job-board",
-      "alert": true
-    },
-    {
-      "platform": "Everyset",
-      "title": "Various finance and bank BG roles",
       "link": "https://jobs.everyset.com/job-board",
       "alert": true
     },
@@ -255,92 +249,98 @@
       "alert": true
     },
     {
-      "platform": "UserInterviews",
-      "title": "Business owners: share your real experiences working with clients",
-      "link": "https://www.userinterviews.com/projects/xEqB0wEGcA/apply",
-      "pay": "$75",
-      "duration": "15 MIN",
-      "source": "UserInterviews",
-      "alert": false
+      "platform": "Everyset",
+      "title": "Parked Cars (Pre-2008)",
+      "link": "https://jobs.everyset.com/job-board",
+      "alert": true
     },
     {
       "platform": "UserInterviews",
-      "title": "Health habits \u2014 60-minute paid video session",
-      "link": "https://www.userinterviews.com/projects/FTFMVKxrGw/apply",
+      "title": "Test a New Investment Portfolio Feature in a Banking App! [Spain]",
+      "link": "https://www.userinterviews.com/projects/X3CYvaR0dA/apply",
       "pay": "$25",
-      "duration": "60 MIN",
+      "duration": "120 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Share your payroll expertise - help shape how employers manage pay schedules with their disability insurance carrier.",
-      "link": "https://www.userinterviews.com/projects/gGd86iQ-8g/apply",
-      "pay": "$50",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "How do you choose what F&B goes on board? In-person discussion in Windsor",
-      "link": "https://www.userinterviews.com/projects/9r8C2EwBHQ/apply",
-      "pay": "$77",
-      "duration": "75 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Life Sciences Operations",
-      "link": "https://www.userinterviews.com/projects/dQKy7E5Uzw/apply",
-      "pay": "$22",
-      "duration": "15 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Share how you find shows to watch on live TV",
-      "link": "https://www.userinterviews.com/projects/vBEc41y_Xw/apply",
-      "pay": "$12",
-      "duration": "16 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Paid In-Person iPhone Typing Study \u2013 Fremont",
-      "link": "https://www.userinterviews.com/projects/3JTT4OyxOQ/apply",
-      "pay": "$80",
-      "duration": "60 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Digital Job Search Experience for Pediatric Nurses Relocating",
-      "link": "https://www.userinterviews.com/projects/v9dFytZDxg/apply",
-      "pay": "$60",
+      "title": "Seeking Medical Insurance Enrollees to Complete a Short Survey",
+      "link": "https://www.userinterviews.com/projects/DHgclbK5Vw/apply",
+      "pay": "$20",
       "duration": "30 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Behind the Scenes of Commercial Insurance Operations (30 Min)",
-      "link": "https://www.userinterviews.com/projects/NIhfkulbTg/apply",
-      "pay": "$100",
-      "duration": "30 Min",
+      "title": "Looking for Current LiberNovo Maxis Chair Owners",
+      "link": "https://www.userinterviews.com/projects/0f-alKsKsA/apply",
+      "pay": "$70",
+      "duration": "70 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "$50 - Get paid for your feedback about filing taxes!",
-      "link": "https://www.userinterviews.com/projects/1UdtAkqYYA/apply",
-      "pay": "$50",
-      "duration": "30 MIN",
+      "title": "Looking for people who are college students!",
+      "link": "https://www.userinterviews.com/projects/RdjZn1Yf9g/apply",
+      "pay": "$1",
+      "duration": "10 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who are college students!",
+      "link": "https://www.userinterviews.com/projects/tMI7i3YHgg/apply",
+      "pay": "$1",
+      "duration": "10 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people that manage documents at work!",
+      "link": "https://www.userinterviews.com/projects/G1Q7NWxObA/apply",
+      "pay": "$10",
+      "duration": "19 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people that manage documents at work!",
+      "link": "https://www.userinterviews.com/projects/PFnDfHiuqg/apply",
+      "pay": "$10",
+      "duration": "19 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people that manage documents at work!",
+      "link": "https://www.userinterviews.com/projects/FmFE8xqB6A/apply",
+      "pay": "$10",
+      "duration": "19 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people that manage documents at work!",
+      "link": "https://www.userinterviews.com/projects/UFMGvMFzaA/apply",
+      "pay": "$10",
+      "duration": "19 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people that manage documents at work!",
+      "link": "https://www.userinterviews.com/projects/_VbrBLpeIg/apply",
+      "pay": "$10",
+      "duration": "19 MIN",
       "source": "UserInterviews",
       "alert": false
     }
