@@ -1,17 +1,50 @@
 {
-  "generated": "2026-12-28T23:10:40.774700+00:00",
+  "generated": "2026-12-29T20:36:07.934381+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
     {
       "platform": "Project Casting",
-      "title": "$5,000 \u201cFast & Furious: Hollywood Drift\u201d Commercial Open Casting Call (Paid...",
-      "link": "https://projectcasting.com/job/5000-fast-furious-hollywood-drift-commercial-open-casting-call-paid-travel",
+      "title": "HIDE OR SEEK? | CASTING CALL \u2014 AGES 50+",
+      "link": "https://projectcasting.com/job/hide-or-seek-casting-call-ages-50",
       "alert": true,
-      "pay": "$5,000",
+      "pay": "$",
+      "location": "California",
+      "date": "December 28, 2026",
+      "source": "N8iV Beauty",
+      "production_type": "Modeling"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Brans Ambassador",
+      "link": "https://projectcasting.com/job/brans-ambassador",
+      "alert": true,
+      "pay": "$",
+      "location": "California",
+      "date": "December 28, 2026",
+      "source": "Les Bons Temps Ent",
+      "production_type": "Events"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "2027 Angels Strike Force Open Casting Call",
+      "link": "https://projectcasting.com/job/2027-angels-strike-force-open-casting-call",
+      "alert": true,
+      "pay": "$",
       "location": "Los Angeles, CA",
-      "date": "December 22, 2026",
-      "source": "Mark Mullen & Associates Casting",
-      "production_type": "Commercials"
+      "date": "December 28, 2026",
+      "source": "Angels Strike Force",
+      "production_type": "Events"
+    },
+    {
+      "platform": "Project Casting",
+      "title": "Now Casting: Brand Ambassadors/Booth Models ($45/Hour)",
+      "link": "https://projectcasting.com/job/now-casting-brand-ambassadors-booth-models-45-hour",
+      "alert": true,
+      "pay": "$45",
+      "location": "California",
+      "date": "December 28, 2026",
+      "source": "Paradym Group Model & Talent Agency",
+      "production_type": "Modeling"
     },
     {
       "platform": "Project Casting",
@@ -52,122 +85,100 @@
       "link": "https://projectcasting.com/job/event-staff-casting-call-for-coat-check-attendants-in-san-francisco",
       "alert": true,
       "pay": "$",
-      "location": "California",
-      "date": "December 22, 2026",
-      "source": "The Allure Agency",
-      "production_type": "Events"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Event Staff Casting Call for Greeters in San Francisco",
-      "link": "https://projectcasting.com/job/event-staff-casting-call-for-greeters-in-san-francisco",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
-      "date": "December 22, 2026",
-      "source": "The Allure Agency",
-      "production_type": "Events"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Event Staff Casting Call for Model Servers in San Francisco",
-      "link": "https://projectcasting.com/job/event-staff-casting-call-for-model-servers-in-san-francisco",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
+      "location": "Los Angeles, CA",
       "date": "December 22, 2026",
       "source": "The Allure Agency",
       "production_type": "Events"
     },
     {
       "platform": "LinkedIn",
-      "title": "Head Designer - Vesture Group Inc.",
-      "link": "https://www.linkedin.com/jobs/view/head-designer-at-vesture-group-inc-4504947542",
+      "title": "Creative Director - Sparks",
+      "link": "https://www.linkedin.com/jobs/view/creative-director-at-sparks-4499264993",
       "alert": false,
       "location": "Los Angeles, CA",
+      "date": "8 hours ago",
+      "source": "Sparks"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Executive Creative Director - Sparks",
+      "link": "https://www.linkedin.com/jobs/view/executive-creative-director-at-sparks-4499266678",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "8 hours ago",
+      "source": "Sparks"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Art Direction & Creative Production - DNAM Brands",
+      "link": "https://www.linkedin.com/jobs/view/art-direction-creative-production-at-dnam-brands-4507072869",
+      "alert": false,
+      "location": "Beverly Hills, CA",
+      "date": "2 hours ago",
+      "source": "DNAM Brands"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Director, Global Social Media - Quince",
+      "link": "https://www.linkedin.com/jobs/view/director-global-social-media-at-quince-4505821519",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "20 hours ago",
+      "source": "Quince"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Account Director, Digital & Creative - Live Nation Entertainment",
+      "link": "https://www.linkedin.com/jobs/view/account-director-digital-creative-at-live-nation-entertainment-4499429938",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "8 hours ago",
+      "source": "Live Nation Entertainment"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Sr. Integrated Marketing Manager, Branded Content Studio - Amazon",
+      "link": "https://www.linkedin.com/jobs/view/sr-integrated-marketing-manager-branded-content-studio-at-amazon-4507036716",
+      "alert": false,
+      "location": "Culver City, CA",
+      "date": "7 hours ago",
+      "source": "Amazon"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Seed Studio Visual Design Manager, Devices and Services - Google",
+      "link": "https://www.linkedin.com/jobs/view/seed-studio-visual-design-manager-devices-and-services-at-google-4505872089",
+      "alert": false,
+      "location": "Los Angeles, CA",
+      "date": "12 hours ago",
+      "source": "Google"
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Head of Brand Marketing Operations - FIGS",
+      "link": "https://www.linkedin.com/jobs/view/head-of-brand-marketing-operations-at-figs-4499469508",
+      "alert": false,
+      "location": "Santa Monica, CA",
       "date": "5 hours ago",
-      "source": "Vesture Group Inc."
+      "source": "FIGS"
     },
     {
       "platform": "LinkedIn",
-      "title": "Senior Manager Brand & Creative - SCAN",
-      "link": "https://www.linkedin.com/jobs/view/senior-manager-brand-creative-at-scan-4453806688",
-      "alert": false,
-      "location": "Long Beach, CA",
-      "date": "4 hours ago",
-      "source": "SCAN"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Associate Creative Director (Sports, Fandoms &amp; Experiences, Brand) [AQ-32863] - Aquent",
-      "link": "https://www.linkedin.com/jobs/view/associate-creative-director-sports-fandoms-amp-experiences-brand-aq-32863-at-aquent-4505002433",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "4 hours ago",
-      "source": "Aquent"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Director, Brand Marketing - Delta Galil Industries",
-      "link": "https://www.linkedin.com/jobs/view/senior-director-brand-marketing-at-delta-galil-industries-4447083515",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "13 hours ago",
-      "source": "Delta Galil Industries"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Creative Director (Freelance) - Team Win Studios",
-      "link": "https://www.linkedin.com/jobs/view/creative-director-freelance-at-team-win-studios-4505809436",
+      "title": "Marketing Manager - Daydreamer Los Angeles",
+      "link": "https://www.linkedin.com/jobs/view/marketing-manager-at-daydreamer-los-angeles-4506237351",
       "alert": false,
       "location": "Los Angeles Metropolitan Area",
-      "date": "3 hours ago",
-      "source": "Team Win Studios"
+      "date": "2 hours ago",
+      "source": "Daydreamer Los Angeles"
     },
     {
       "platform": "LinkedIn",
-      "title": "Senior Manager, Creative Strategy | Hispanic Audience - Cella",
-      "link": "https://www.linkedin.com/jobs/view/senior-manager-creative-strategy-hispanic-audience-at-cella-4499755779",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "6 hours ago",
-      "source": "Cella"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Manager, Creative Strategist | Product Marketing - Cella",
-      "link": "https://www.linkedin.com/jobs/view/senior-manager-creative-strategist-product-marketing-at-cella-4501405931",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "6 hours ago",
-      "source": "Cella"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Senior Marketing Director, Individual Retirement - Corebridge Financial",
-      "link": "https://www.linkedin.com/jobs/view/senior-marketing-director-individual-retirement-at-corebridge-financial-4464573991",
-      "alert": false,
-      "location": "Los Angeles, CA",
-      "date": "9 hours ago",
-      "source": "Corebridge Financial"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Brand Planning - Viking",
-      "link": "https://www.linkedin.com/jobs/view/director-brand-planning-at-viking-4505029875",
-      "alert": false,
-      "location": "Los Angeles Metropolitan Area",
-      "date": "8 minutes ago",
-      "source": "Viking"
-    },
-    {
-      "platform": "LinkedIn",
-      "title": "Director, Ad Sales Marketing - Spotter",
-      "link": "https://www.linkedin.com/jobs/view/director-ad-sales-marketing-at-spotter-4473404029",
+      "title": "Principal Product Designer Lead - Linktree",
+      "link": "https://www.linkedin.com/jobs/view/principal-product-designer-lead-at-linktree-4465104918",
       "alert": false,
       "location": "Los Angeles, CA",
       "date": "7 hours ago",
-      "source": "Spotter"
+      "source": "Linktree"
     },
     {
       "platform": "Central Casting",
@@ -256,6 +267,42 @@
     },
     {
       "platform": "UserInterviews",
+      "title": "Hey Vancouver! Do you enjoy shopping?",
+      "link": "https://www.userinterviews.com/projects/-fQojxWt9Q/apply",
+      "pay": "$225",
+      "duration": "75 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Galaxy AI Study",
+      "link": "https://www.userinterviews.com/projects/PRlo_7pcng/apply",
+      "pay": "$50",
+      "duration": "30 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Your Phone, Your Downtime \u2013 Share Your Everyday App Habits!",
+      "link": "https://www.userinterviews.com/projects/TYPg64TgTA/apply",
+      "pay": "$10",
+      "duration": "10 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "AT&T Credit Card Research",
+      "link": "https://www.userinterviews.com/projects/LvCgT-Q2yw/apply",
+      "pay": "$250",
+      "duration": "120 MIN",
+      "source": "UserInterviews",
+      "alert": true
+    },
+    {
+      "platform": "UserInterviews",
       "title": "Chicago 25th Ward Voters",
       "link": "https://www.userinterviews.com/projects/CO66eaz2RQ/apply",
       "pay": "$125",
@@ -265,12 +312,12 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Employment Study!",
-      "link": "https://www.userinterviews.com/projects/9AVcqqYM_w/apply",
-      "pay": "$300",
-      "duration": "90 MIN",
+      "title": "Share your feedback on a new AI product for development, get $100 gift card!",
+      "link": "https://www.userinterviews.com/projects/ScEBz3jKyg/apply",
+      "pay": "$100",
+      "duration": "60 MIN",
       "source": "UserInterviews",
-      "alert": true
+      "alert": false
     },
     {
       "platform": "UserInterviews",
@@ -283,15 +330,6 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "\ud83c\udfb8 Calling All Musicians & Music Lovers \u2013 Get a Chance to Test and Keep a $600 Smart Guitar!",
-      "link": "https://www.userinterviews.com/projects/H_sDG0x8Pw/apply",
-      "pay": "$600",
-      "duration": "30 MIN",
-      "source": "UserInterviews",
-      "alert": true
-    },
-    {
-      "platform": "UserInterviews",
       "title": "Do you sell online? Then we want to hear more!",
       "link": "https://www.userinterviews.com/projects/c37oymg4mQ/apply",
       "pay": "$15",
@@ -301,46 +339,19 @@
     },
     {
       "platform": "UserInterviews",
+      "title": "Live Game Playtest (60mins) \u2013 Verbal Feedback Required",
+      "link": "https://www.userinterviews.com/projects/B7aXfhjkwQ/apply",
+      "pay": "$25",
+      "duration": "60min",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
       "title": "Looking for people who use Buy Now, Pay Later!",
       "link": "https://www.userinterviews.com/projects/M_UHtYHiFQ/apply",
       "pay": "$1",
       "duration": "1 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who have migraines!",
-      "link": "https://www.userinterviews.com/projects/Fa0HnC6MZg/apply",
-      "pay": "$1",
-      "duration": "3 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who work in business!",
-      "link": "https://www.userinterviews.com/projects/h_A4U3Dd9Q/apply",
-      "pay": "$1",
-      "duration": "5 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Travelers Shopping Platform",
-      "link": "https://www.userinterviews.com/projects/LG85xITxCg/apply",
-      "pay": "$30",
-      "duration": "30 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "US Consumers",
-      "link": "https://www.userinterviews.com/projects/LFLiVyc5uQ/apply",
-      "pay": "$35",
-      "duration": "38 MIN",
       "source": "UserInterviews",
       "alert": false
     }
@@ -353,7 +364,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     "LinkedIn": {
       "status": "ok",
