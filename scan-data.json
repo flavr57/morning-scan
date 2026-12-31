@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-30T21:07:21.675555+00:00",
+  "generated": "2026-12-31T20:23:01.447513+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
+    {
+      "platform": "Project Casting",
+      "title": "Los Angeles Casting Call for Newborns, Twins, and Multiples",
+      "link": "https://projectcasting.com/job/los-angeles-casting-call-for-newborns-twins-and-multiples",
+      "alert": true,
+      "pay": "$",
+      "location": "Los Angeles, CA",
+      "date": "December 30, 2026",
+      "source": "Paloma Model & Talent",
+      "production_type": "Modeling"
+    },
     {
       "platform": "Project Casting",
       "title": "$25,000/Year + $150/Hour Male Talent Ages 40+ for Interactive AI Avatar...",
@@ -56,28 +67,6 @@
       "date": "December 29, 2026",
       "source": "HEYDOH",
       "production_type": "Social Media Content"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "HIDE OR SEEK? | CASTING CALL \u2014 AGES 50+",
-      "link": "https://projectcasting.com/job/hide-or-seek-casting-call-ages-50",
-      "alert": true,
-      "pay": "$",
-      "location": "California",
-      "date": "December 28, 2026",
-      "source": "N8iV Beauty",
-      "production_type": "Modeling"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "Brans Ambassador",
-      "link": "https://projectcasting.com/job/brans-ambassador",
-      "alert": true,
-      "pay": "$",
-      "location": "Los Angeles, CA",
-      "date": "December 28, 2026",
-      "source": "Les Bons Temps Ent",
-      "production_type": "Events"
     },
     {
       "platform": "Central Casting",
@@ -166,8 +155,53 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/LZ69t8sHag/apply",
+      "title": "UserTesting test: Survey",
+      "link": "https://www.userinterviews.com/projects/Nechq96pRA/apply",
+      "pay": "$15",
+      "duration": "20 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Moving Soon? Test a New In-App Internet Service Transfer Feature [United States]",
+      "link": "https://www.userinterviews.com/projects/g5cwXDVGrA/apply",
+      "pay": "$100",
+      "duration": "80 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Medicaid HCBS Case Managers and Supervisors \u2014 Share Your Experience",
+      "link": "https://www.userinterviews.com/projects/mkwrwsE0rQ/apply",
+      "pay": "$75",
+      "duration": "45 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who buy makeup online!",
+      "link": "https://www.userinterviews.com/projects/MKtqJr0Gwg/apply",
+      "pay": "$10",
+      "duration": "11 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who use WhatsApp weekly!",
+      "link": "https://www.userinterviews.com/projects/oB0X1lrQHg/apply",
+      "pay": "$5",
+      "duration": "19 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Looking for people who own an air purifier!",
+      "link": "https://www.userinterviews.com/projects/7qIZyyQTzQ/apply",
       "pay": "$1",
       "duration": "1 MIN",
       "source": "UserInterviews",
@@ -175,84 +209,39 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who want to share feedback on a product!",
-      "link": "https://www.userinterviews.com/projects/GzdB-BshOw/apply",
-      "pay": "$1",
-      "duration": "1 MIN",
+      "title": "Share Your Opinions \u2014 Lifestyle & Leisure Survey",
+      "link": "https://www.userinterviews.com/projects/L6aTPp8Xmw/apply",
+      "pay": "$21",
+      "duration": "43 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Sports Industry Insights",
-      "link": "https://www.userinterviews.com/projects/apTVeZIzAg/apply",
-      "pay": "$11",
-      "duration": "15 MIN",
+      "title": "A short survey about supply chain planning work",
+      "link": "https://www.userinterviews.com/projects/MruhFGtHIw/apply",
+      "pay": "$30",
+      "duration": "12 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Interview | Music Creation & Performance Study #1",
-      "link": "https://www.userinterviews.com/projects/ta68YOqePg/apply",
-      "pay": "$45",
-      "duration": "30 MIN",
+      "title": "A short survey about supply chain planning work",
+      "link": "https://www.userinterviews.com/projects/eo88qVt7tw/apply",
+      "pay": "$30",
+      "duration": "12 MIN",
       "source": "UserInterviews",
       "alert": false
     },
     {
       "platform": "UserInterviews",
-      "title": "Looking for people who handle documents at work!",
-      "link": "https://www.userinterviews.com/projects/XTMTaW4cQQ/apply",
-      "pay": "$10",
+      "title": "Share your banking experience!",
+      "link": "https://www.userinterviews.com/projects/77k-oCPJXQ/apply",
+      "pay": "$20",
       "duration": "20 MIN",
       "source": "UserInterviews",
       "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who handle documents at work!",
-      "link": "https://www.userinterviews.com/projects/YMreSieaug/apply",
-      "pay": "$10",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who handle documents at work!",
-      "link": "https://www.userinterviews.com/projects/nGHDelhvvg/apply",
-      "pay": "$10",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who handle documents at work!",
-      "link": "https://www.userinterviews.com/projects/jH0pgj97Lw/apply",
-      "pay": "$10",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who handle documents at work!",
-      "link": "https://www.userinterviews.com/projects/Qph7dzbJ7g/apply",
-      "pay": "$10",
-      "duration": "20 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Connecticut In-Person Focus Group!",
-      "link": "https://www.userinterviews.com/projects/Zs4zerqlHQ/apply",
-      "pay": "$150",
-      "duration": "120 MIN",
-      "source": "UserInterviews",
-      "alert": true
     }
   ],
   "errors": {
@@ -265,7 +254,7 @@
     },
     "Project Casting": {
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     "LinkedIn": {
       "status": "error",
