@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-31T20:23:01.447513+00:00",
+  "generated": "2027-01-01T20:41:46.961827+00:00",
   "location": "Hermosa Beach, CA",
   "items": [
+    {
+      "platform": "Project Casting",
+      "title": "$350/Day Major Latin TV Network Promo Commercial",
+      "link": "https://projectcasting.com/job/350-day-major-latin-tv-network-promo-commercial",
+      "alert": true,
+      "pay": "$350",
+      "location": "California",
+      "date": "December 31, 2026",
+      "source": "Exo's Casting",
+      "production_type": "Commercials"
+    },
     {
       "platform": "Project Casting",
       "title": "Los Angeles Casting Call for Newborns, Twins, and Multiples",
@@ -52,21 +63,10 @@
       "link": "https://projectcasting.com/job/innerglo-apparel-casting-call-for-male-models",
       "alert": true,
       "pay": "$",
-      "location": "California",
+      "location": "Los Angeles, CA",
       "date": "December 29, 2026",
       "source": "Inner Gl\u00f6 Activewear",
       "production_type": "Modeling"
-    },
-    {
-      "platform": "Project Casting",
-      "title": "$50/Hour Bay Area Casting Call for Content Creators",
-      "link": "https://projectcasting.com/job/50-hour-bay-area-casting-call-for-content-creators",
-      "alert": true,
-      "pay": "$50",
-      "location": "California",
-      "date": "December 29, 2026",
-      "source": "HEYDOH",
-      "production_type": "Social Media Content"
     },
     {
       "platform": "Central Casting",
@@ -164,12 +164,12 @@
     },
     {
       "platform": "UserInterviews",
-      "title": "Moving Soon? Test a New In-App Internet Service Transfer Feature [United States]",
-      "link": "https://www.userinterviews.com/projects/g5cwXDVGrA/apply",
-      "pay": "$100",
-      "duration": "80 MIN",
+      "title": "The Business You\u2019re Building and Where You Want to Take It",
+      "link": "https://www.userinterviews.com/projects/PDsTjY7hKQ/apply",
+      "pay": "$175",
+      "duration": "45 MIN",
       "source": "UserInterviews",
-      "alert": false
+      "alert": true
     },
     {
       "platform": "UserInterviews",
@@ -177,24 +177,6 @@
       "link": "https://www.userinterviews.com/projects/mkwrwsE0rQ/apply",
       "pay": "$75",
       "duration": "45 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who buy makeup online!",
-      "link": "https://www.userinterviews.com/projects/MKtqJr0Gwg/apply",
-      "pay": "$10",
-      "duration": "11 MIN",
-      "source": "UserInterviews",
-      "alert": false
-    },
-    {
-      "platform": "UserInterviews",
-      "title": "Looking for people who use WhatsApp weekly!",
-      "link": "https://www.userinterviews.com/projects/oB0X1lrQHg/apply",
-      "pay": "$5",
-      "duration": "19 MIN",
       "source": "UserInterviews",
       "alert": false
     },
@@ -238,6 +220,24 @@
       "platform": "UserInterviews",
       "title": "Share your banking experience!",
       "link": "https://www.userinterviews.com/projects/77k-oCPJXQ/apply",
+      "pay": "$20",
+      "duration": "20 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Aimez-vous pratiquer des activit\u00e9s de plein air ? Alors, cette \u00e9tude est faite pour vous ! [P-31108-41/473977]",
+      "link": "https://www.userinterviews.com/projects/1ObSIXgg5w/apply",
+      "pay": "$15",
+      "duration": "35 MIN",
+      "source": "UserInterviews",
+      "alert": false
+    },
+    {
+      "platform": "UserInterviews",
+      "title": "Qualitative research study, your input is needed [P-30853-18/473969]",
+      "link": "https://www.userinterviews.com/projects/vS9ly_DfDg/apply",
       "pay": "$20",
       "duration": "20 MIN",
       "source": "UserInterviews",
